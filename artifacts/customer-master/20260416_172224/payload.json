@@ -1,0 +1,17 @@
+{
+  "CardCode": "AKU0018",
+  "CardName": "AKU-Serito commercial",
+  "CardType": "cCustomer",
+  "GroupCode": 126,
+  "Currency": "NGN",
+  "Phone1": "+234 803 666 9690",
+  "SalesPersonCode": 70,
+  "PayTermsGrpCode": -1,
+  "PriceListNum": 1,
+  "Country": "CN",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "AKU",
+  "U_ZDDZ": "Y",
+  "U_IsSync": "Y"
+}

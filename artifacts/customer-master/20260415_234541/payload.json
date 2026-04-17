@@ -1,0 +1,28 @@
+{
+  "CardCode": "GMB0012",
+  "CardName": "AB MAI TAYA",
+  "CardType": "cCustomer",
+  "GroupCode": 127,
+  "Currency": "NGN",
+  "SalesPersonCode": 31,
+  "PayTermsGrpCode": -1,
+  "PriceListNum": 1,
+  "Country": "CN",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "GMB",
+  "U_ZDDZ": "Y",
+  "U_IsSync": "Y",
+  "BPAddresses": [
+    {
+      "AddressName": "BillTo",
+      "AddressType": "bo_BillTo",
+      "Street": "GOMBE GMB0012",
+      "Block": null,
+      "City": null,
+      "County": null,
+      "Country": "CN",
+      "ZipCode": null
+    }
+  ]
+}

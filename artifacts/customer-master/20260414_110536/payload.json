@@ -1,0 +1,16 @@
+{
+  "CardCode": "CTEST9997",
+  "CardName": "Codex Customer Success Test 2",
+  "CardType": "cCustomer",
+  "GroupCode": 101,
+  "Currency": "USD",
+  "SalesPersonCode": 5,
+  "PayTermsGrpCode": 26,
+  "PriceListNum": 1,
+  "Country": "US",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "C",
+  "U_ZDDZ": "N",
+  "U_IsSync": "N"
+}

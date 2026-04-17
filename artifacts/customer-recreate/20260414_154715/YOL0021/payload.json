@@ -1,0 +1,16 @@
+{
+  "CardCode": "YOL0021",
+  "CardName": "AMB Plastic Enterprises",
+  "CardType": "cCustomer",
+  "GroupCode": 124,
+  "Currency": "NGN",
+  "SalesPersonCode": 5,
+  "PayTermsGrpCode": -1,
+  "PriceListNum": 1,
+  "Country": "CN",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "YOL",
+  "U_ZDDZ": "Y",
+  "U_IsSync": "Y"
+}

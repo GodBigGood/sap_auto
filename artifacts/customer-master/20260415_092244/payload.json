@@ -1,0 +1,16 @@
+{
+  "CardCode": "YOL0022",
+  "CardName": "YOL-Tochukwu mubi",
+  "CardType": "cCustomer",
+  "GroupCode": 124,
+  "Currency": "NGN",
+  "SalesPersonCode": 56,
+  "PayTermsGrpCode": -1,
+  "PriceListNum": 1,
+  "Country": "CN",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "YOL",
+  "U_ZDDZ": "Y",
+  "U_IsSync": "Y"
+}

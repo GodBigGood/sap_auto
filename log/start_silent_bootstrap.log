@@ -1,0 +1,10 @@
+============================================================
+SAP Operations Automation dependency bootstrap
+Workdir : D:\ProjectOfSAP\SAPManager\sap_auto
+Python  : D:\anaconda\python.exe
+============================================================
+Required groups: core, tray
+Required packages:
+  [core] fastapi, uvicorn, httpx, python-multipart, pymysql
+  [tray] pystray, pillow
+No missing packages detected.

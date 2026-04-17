@@ -1,0 +1,9 @@
+{
+  "status_code": 200,
+  "body": {
+    "odata.metadata": "https://hanab1:50000/b1s/v1/$metadata#B1Sessions/@Element",
+    "SessionId": "27de699e-37d6-11f1-8000-fa163e6dcccd",
+    "Version": "1000191",
+    "SessionTimeout": 30
+  }
+}

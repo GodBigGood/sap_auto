@@ -1,0 +1,46 @@
+{
+  "YOL0021": {
+    "CardCode": "YOL0021",
+    "CardName": "AMB Plastic Enterprises",
+    "CardType": "cCustomer",
+    "GroupCode": 124,
+    "Currency": "NGN",
+    "SalesPersonCode": 5,
+    "PayTermsGrpCode": -1,
+    "PriceListNum": 1,
+    "Country": "CN",
+    "Valid": "tYES",
+    "Frozen": "tNO",
+    "U_Division": "YOL",
+    "U_ZDDZ": "Y",
+    "U_IsSync": "Y"
+  },
+  "LAG0599": {
+    "CardCode": "LAG0599",
+    "CardName": "Peaceful Convoy",
+    "CardType": "cCustomer",
+    "GroupCode": 105,
+    "Currency": "NGN",
+    "SalesPersonCode": 6,
+    "PayTermsGrpCode": -1,
+    "PriceListNum": 1,
+    "Country": "CN",
+    "Valid": "tYES",
+    "Frozen": "tNO",
+    "U_Division": "LAG",
+    "U_ZDDZ": "Y",
+    "U_IsSync": "Y",
+    "BPAddresses": [
+      {
+        "AddressName": "BillTo",
+        "AddressType": "bo_BillTo",
+        "Street": "Shagamu Ph No: 08161642866 Chen",
+        "Block": null,
+        "City": null,
+        "County": null,
+        "Country": "CN",
+        "ZipCode": null
+      }
+    ]
+  }
+}

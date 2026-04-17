@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-04-14T15:47:15",
+  "artifact_dir": "d:\\ProjectOfSAP\\SAPManager\\sap_auto\\artifacts\\customer-recreate\\20260414_154715",
+  "steps": [
+    {
+      "card_code": "YOL0021",
+      "exists_before": true,
+      "delete_status": "deleted",
+      "exists_after_delete": false,
+      "create_status": "created",
+      "created_name": "AMB Plastic Enterprises",
+      "u_is_sync": "Y",
+      "u_zddz": "Y"
+    },
+    {
+      "card_code": "LAG0599",
+      "exists_before": true,
+      "delete_status": "deleted",
+      "exists_after_delete": false,
+      "create_status": "created",
+      "created_name": "Peaceful Convoy",
+      "u_is_sync": "Y",
+      "u_zddz": "Y"
+    }
+  ],
+  "ended_at": "2026-04-14T15:47:19",
+  "status": "completed"
+}

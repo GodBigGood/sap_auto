@@ -1,0 +1,17 @@
+{
+  "CardCode": "LAG0601",
+  "CardName": "LAG-Gentec Energy Nigeria Ltd",
+  "CardType": "cCustomer",
+  "GroupCode": 105,
+  "Currency": "NGN",
+  "Phone1": "+234 8087854816",
+  "SalesPersonCode": 22,
+  "PayTermsGrpCode": -1,
+  "PriceListNum": 1,
+  "Country": "CN",
+  "Valid": "tYES",
+  "Frozen": "tNO",
+  "U_Division": "LAG",
+  "U_ZDDZ": "Y",
+  "U_IsSync": "S"
+}

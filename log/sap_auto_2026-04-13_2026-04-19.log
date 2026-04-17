@@ -1,0 +1,2385 @@
+[2026-04-13 00:23:15] [BLACKLIST] IP 221.13.86.152 visited forbidden path /master-status; blocked for 24 hour(s)
+[2026-04-13 02:22:01] [BLACKLIST] IP 106.75.129.130 visited forbidden path /master-status; blocked for 24 hour(s)
+[2026-04-13 05:34:34] [BLACKLIST] IP 121.36.70.64 visited forbidden path /sse; blocked for 24 hour(s)
+[2026-04-13 10:18:06] [BLACKLIST] IP 66.132.195.121 visited forbidden path ; blocked for 24 hour(s)
+[2026-04-13 14:55:50] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-13 14:55:50] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-13 14:56:05] [SAP_LIST] Listed open SAP flows kind=all total=3
+[2026-04-13 14:56:32] [SAP_LIST] Listed open SAP flows kind=draft total=2
+[2026-04-13 14:56:39] [SAP_LIST] Listed open SAP flows kind=order total=2
+INFO:     Started server process [77016]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63756 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63757 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63687 - "GET /sap_list?pwd=Weilin.26&doc_kind=&limit=30 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+[2026-04-13 19:15:53] [PROCESS] Built SAP-first process bundle for invoice:205504
+[2026-04-13 19:25:52] [RESET] Built reset plan for invoice:205504 target=invoice
+[2026-04-13 19:25:54] [RESET] Built reset plan for invoice:205504 target=sales_order
+[2026-04-13 19:25:55] [RESET] Built reset plan for order:198055 target=sales_order
+INFO:     Started server process [72976]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+26-04-13_2026-04-19.log
+INFO:     Started server process [30280]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54596 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54596 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55467 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+
+[2026-04-13 20:00:46] [SAP_LIST] Listed open SAP flows kind=all total=24
+[2026-04-13 20:01:03] [PROCESS] Built SAP-first process bundle for invoice:197915
+INFO:     Started server process [92548]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+26-04-13_2026-04-19.log
+[2026-04-13 20:05:02] [RESET] Built reset plan for invoice:205504 target=invoice
+INFO:     Started server process [39744]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58401 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58953 - "GET /process?pwd=Weilin.26&doc_kind=order&doc_entry=198075 HTTP/1.1" 200 OK
+INFO:     Started server process [2136]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62683 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62683 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62683 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63225 - "GET /process?pwd=Weilin.26&doc_kind=order&doc_entry=198075 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49566 - "GET /process/reset?pwd=Weilin.26&doc_kind=order&doc_entry=198075&target=invoice HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49978 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49978 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     Started server process [86692]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+26-04-13_2026-04-19.log
+INFO:     Started server process [46304]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     139.9.198.112:55581 - "GET /process/bpm-link?pwd=Weilin.26&record_id=84642&business_key=3b608588-cc49-4215-9265-beeb4924d4a3&sn=SK20251028376 HTTP/1.1" 200 OK
+INFO:     172.232.232.169:47920 - "GET / HTTP/1.0" 401 Unauthorized
+INFO:     172.232.232.169:50068 - "GET /nice%20ports%2C/Trinity.txt.bak HTTP/1.0" 404 Not Found
+INFO:     172.232.232.169:34044 - "GET / HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:33226 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+[2026-04-14 09:27:32] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 09:27:32] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 09:27:46] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 09:27:46] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:04:18] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:04:18] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:04:24] [CUSTOMER] Pre-check payload
+[2026-04-14 11:04:24] {
+[2026-04-14 11:04:24]   "CardCode": "CTEST9999",
+[2026-04-14 11:04:24]   "CardName": "Codex Customer Test",
+[2026-04-14 11:04:24]   "CardType": "cCustomer",
+[2026-04-14 11:04:24]   "GroupCode": 101,
+[2026-04-14 11:04:24]   "Currency": "USD",
+[2026-04-14 11:04:24]   "SalesPersonCode": 5,
+[2026-04-14 11:04:24]   "PayTermsGrpCode": 26,
+[2026-04-14 11:04:24]   "PriceListNum": 1,
+[2026-04-14 11:04:24]   "Country": "US",
+[2026-04-14 11:04:24]   "Valid": "tYES",
+[2026-04-14 11:04:24]   "Frozen": "tNO",
+[2026-04-14 11:04:24]   "U_Division": "C",
+[2026-04-14 11:04:24]   "U_ZDDZ": "N",
+[2026-04-14 11:04:24]   "U_IsSync": "N"
+[2026-04-14 11:04:24] }
+[2026-04-14 11:04:48] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:04:48] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:04:58] [CUSTOMER] Pre-check payload
+[2026-04-14 11:04:58] {
+[2026-04-14 11:04:58]   "CardCode": "CTEST9998",
+[2026-04-14 11:04:58]   "CardName": "Codex Customer Success Test",
+[2026-04-14 11:04:58]   "CardType": "cCustomer",
+[2026-04-14 11:04:58]   "GroupCode": 101,
+[2026-04-14 11:04:58]   "Currency": "USD",
+[2026-04-14 11:04:58]   "SalesPersonCode": 5,
+[2026-04-14 11:04:58]   "PayTermsGrpCode": 26,
+[2026-04-14 11:04:58]   "PriceListNum": 1,
+[2026-04-14 11:04:58]   "Country": "US",
+[2026-04-14 11:04:58]   "Valid": "tYES",
+[2026-04-14 11:04:58]   "Frozen": "tNO",
+[2026-04-14 11:04:58]   "U_Division": "C",
+[2026-04-14 11:04:58]   "U_ZDDZ": "N",
+[2026-04-14 11:04:58]   "U_IsSync": "N"
+[2026-04-14 11:04:58] }
+[2026-04-14 11:04:59] [CUSTOMER] Create response
+[2026-04-14 11:04:59] {
+[2026-04-14 11:04:59]   "CardCode": "CTEST9998"
+[2026-04-14 11:04:59] }
+[2026-04-14 11:05:24] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:05:24] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:05:35] [CUSTOMER] Pre-check payload
+[2026-04-14 11:05:35] {
+[2026-04-14 11:05:35]   "CardCode": "CTEST9997",
+[2026-04-14 11:05:35]   "CardName": "Codex Customer Success Test 2",
+[2026-04-14 11:05:35]   "CardType": "cCustomer",
+[2026-04-14 11:05:35]   "GroupCode": 101,
+[2026-04-14 11:05:35]   "Currency": "USD",
+[2026-04-14 11:05:35]   "SalesPersonCode": 5,
+[2026-04-14 11:05:35]   "PayTermsGrpCode": 26,
+[2026-04-14 11:05:35]   "PriceListNum": 1,
+[2026-04-14 11:05:35]   "Country": "US",
+[2026-04-14 11:05:35]   "Valid": "tYES",
+[2026-04-14 11:05:35]   "Frozen": "tNO",
+[2026-04-14 11:05:35]   "U_Division": "C",
+[2026-04-14 11:05:35]   "U_ZDDZ": "N",
+[2026-04-14 11:05:35]   "U_IsSync": "N"
+[2026-04-14 11:05:35] }
+[2026-04-14 11:05:36] [CUSTOMER] Create response
+[2026-04-14 11:05:36] {
+[2026-04-14 11:05:36]   "CardCode": "CTEST9997"
+[2026-04-14 11:05:36] }
+[2026-04-14 11:06:05] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:06:05] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:06:10] [CUSTOMER] Pre-check payload
+[2026-04-14 11:06:10] {
+[2026-04-14 11:06:10]   "_blocked": true,
+[2026-04-14 11:06:10]   "message": "Resolve blocking validation issues before building the SAP BusinessPartners payload."
+[2026-04-14 11:06:10] }
+[2026-04-14 11:06:30] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:06:30] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:06:33] [CUSTOMER] Pre-check payload
+[2026-04-14 11:06:33] {
+[2026-04-14 11:06:33]   "_blocked": true,
+[2026-04-14 11:06:33]   "message": "Resolve blocking validation issues before building the SAP BusinessPartners payload."
+[2026-04-14 11:06:33] }
+INFO:     Started server process [67400]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64418 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64418 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64578 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64578 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+[2026-04-14 11:14:52] [SAP_LIST] Listed open SAP flows kind=all total=24
+[2026-04-14 11:35:47] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:35:47] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:35:47] [BLACKLIST] IP testclient visited unknown path /unknown-path-for-blacklist-test with method GET; blocked for 24 hour(s)
+[2026-04-14 11:36:03] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:36:03] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:36:22] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:36:22] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:36:51] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 11:36:51] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 11:37:15] [SAP_LIST] Listed open SAP flows kind=all total=24
+[2026-04-14 11:37:15] [BLACKLIST] IP testclient visited unknown path /unknown-route-blacklist-check with method GET; blocked for 24 hour(s)
+INFO:     Started server process [44252]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54798 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54798 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:54982 - "GET /process?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /sap/command?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /log?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:54985 - "GET /sap/command?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+[2026-04-14 12:06:30] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 12:06:30] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+[2026-04-14 12:06:30] [BLACKLIST] Startup release completed. Cleared 0 blocked IP(s).
+[2026-04-14 12:06:30] [BLACKLIST] IP testclient visited unknown path /typed-unknown-url-test with method GET; blocked for 24 hour(s)
+INFO:     Started server process [73380]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50192 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:52397 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:52408 - "GET /sap_list/data?pwd=Weilin.26&limit=24 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51459 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51461 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51463 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52078 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=K HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52080 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Ke HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52080 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kev HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52078 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Ke%27v HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52078 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kevin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52078 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kevin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52092 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kevin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52092 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kevin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52259 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kevin HTTP/1.1" 200 OK
+[2026-04-14 14:32:17] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-14 14:32:17] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-13_2026-04-19.log
+INFO:     Started server process [55300]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53823 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53824 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53831 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=K HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53831 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=P HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53831 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=P HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54028 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=K HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54035 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Ka HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54037 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Ke HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54037 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Ke HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54028 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Kev HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54035 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=K HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54035 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=KELVIN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54035 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=KELVIN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54362 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54368 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60787 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60787 - "GET /customer/region-data?pwd=Weilin.26&region=YOL HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.107:19602 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.195.107:19610 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.107:40306 - "GET /wiki HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+INFO:     91.231.89.244:48381 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     91.231.89.169:47001 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.93.89.193:27369 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     185.93.89.191:42493 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     35.205.167.42:57930 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.9.198.112:49221 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49225 - "GET /sap/command/Invoices%28199699%29?pwd=Weilin.26&%24select=DocEntry%2CDocNum%2CCardCode%2CCardName%2CDocDate%2CDocumentStatus%2CDocTotal%2CPaidToDate%2CComments&%24expand=DocumentLines%28%24select%3DLineNum%2CItemCode%2CItemDescription%2CQuantity%2COpenQuantity%2CLineStatus%2CTargetType%2CTrgetEntry%2CBaseType%2CBaseEntry%2CBaseLine%29 HTTP/1.1" 400 Bad Request
+INFO:     139.9.198.112:49226 - "POST /sap/command?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49251 - "POST /sap/command?pwd=Weilin.26 HTTP/1.1" 400 Bad Request
+INFO:     139.9.198.112:49255 - "POST /sap/command?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49254 - "GET /sap/command/Invoices%28199699%29?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49285 - "GET /sap/command/IncomingPayments?pwd=Weilin.26&%24select=DocEntry%2CDocNum%2CCardCode%2CDocDate%2CCashSum%2CTransferSum%2CRemarks&%24filter=CardCode+eq+%27LAG0167%27&%24orderby=DocEntry+desc&%24top=20 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49287 - "POST /sap/command?pwd=Weilin.26 HTTP/1.1" 400 Bad Request
+INFO:     139.9.198.112:49286 - "GET /sap/command/Invoices%28199699%29?pwd=Weilin.26 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     123.160.221.139:43442 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     123.160.221.139:46426 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     123.160.223.75:39788 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     204.76.203.51:47202 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.53:34146 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.53:36110 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.195.53:36122 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+Exception in callback _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)
+handle: <Handle _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 274, in _data_received
+    self._protocol.data_received(data)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 175, in data_received
+    self.handle_events()
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 184, in handle_events
+    self.send_400_response(msg)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 307, in send_400_response
+    output = self.conn.send(event)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 538, in send
+    data_list = self.send_with_data_passthrough(event)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 563, in send_with_data_passthrough
+    self._process_event(self.our_role, event)
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 284, in _process_event
+    self._cstate.process_event(role, type(event), server_switch_event)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 291, in process_event
+    self._fire_event_triggered_transitions(role, _event_type)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 309, in _fire_event_triggered_transitions
+    raise LocalProtocolError(
+h11._util.LocalProtocolError: can't handle event type Response when role=SERVER and state=MUST_CLOSE
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.53:36186 - "GET /wiki HTTP/1.1" 403 Forbidden
+INFO:     27.47.24.143:21108 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     5.187.35.142:9972 - "GET /../../../../../../etc/passwd HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.177:51200 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.177:5028 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.172.177:5034 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.177:37840 - "GET /.well-known/security.txt HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+INFO:     120.46.204.68:46446 - "HEAD /wiki HTTP/1.1" 404 Not Found
+INFO:     120.46.204.68:20622 - "GET /wiki HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:42676 - "GET http%3A//azenv.net/ HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:61268 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61698 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61700 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61701 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61787 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61904 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62299 - "GET / HTTP/1.1" 401 Unauthorized
+null,
+[2026-04-14 14:36:51]   "LinkedBusinessPartner": null,
+[2026-04-14 14:36:51]   "LastMultiReconciliationNum": null,
+[2026-04-14 14:36:51]   "DeferredTax": "tNO",
+[2026-04-14 14:36:51]   "Equalization": "tNO",
+[2026-04-14 14:36:51]   "SubjectToWithholdingTax": "boNO",
+[2026-04-14 14:36:51]   "CertificateNumber": null,
+[2026-04-14 14:36:51]   "ExpirationDate": null,
+[2026-04-14 14:36:51]   "NationalInsuranceNum": null,
+[2026-04-14 14:36:51]   "AccrualCriteria": "tNO",
+[2026-04-14 14:36:51]   "WTCode": null,
+[2026-04-14 14:36:51]   "BillToBuildingFloorRoom": "",
+[2026-04-14 14:36:51]   "DownPaymentClearAct": "",
+[2026-04-14 14:36:51]   "ChannelBP": null,
+[2026-04-14 14:36:51]   "DefaultTechnician": null,
+[2026-04-14 14:36:51]   "BilltoDefault": "BillTo",
+[2026-04-14 14:36:51]   "CustomerBillofExchangDisc": null,
+[2026-04-14 14:36:51]   "Territory": null,
+[2026-04-14 14:36:51]   "ShipToBuildingFloorRoom": null,
+[2026-04-14 14:36:51]   "CustomerBillofExchangPres": null,
+[2026-04-14 14:36:51]   "ProjectCode": null,
+[2026-04-14 14:36:51]   "VatGroupLatinAmerica": null,
+[2026-04-14 14:36:51]   "DunningTerm": null,
+[2026-04-14 14:36:51]   "Website": null,
+[2026-04-14 14:36:51]   "OtherReceivablePayable": null,
+[2026-04-14 14:36:51]   "BillofExchangeonCollection": null,
+[2026-04-14 14:36:51]   "CompanyPrivate": "cCompany",
+[2026-04-14 14:36:51]   "LanguageCode": 15,
+[2026-04-14 14:36:51]   "UnpaidBillofExchange": null,
+[2026-04-14 14:36:51]   "WithholdingTaxDeductionGroup": -1,
+[2026-04-14 14:36:51]   "ClosingDateProcedureNumber": null,
+[2026-04-14 14:36:51]   "Profession": null,
+[2026-04-14 14:36:51]   "BankChargesAllocationCode": null,
+[2026-04-14 14:36:51]   "TaxRoundingRule": "trr_CompanyDefault",
+[2026-04-14 14:36:51]   "Properties1": "tNO",
+[2026-04-14 14:36:51]   "Properties2": "tNO",
+[2026-04-14 14:36:51]   "Properties3": "tNO",
+[2026-04-14 14:36:51]   "Properties4": "tNO",
+[2026-04-14 14:36:51]   "Properties5": "tNO",
+[2026-04-14 14:36:51]   "Properties6": "tNO",
+[2026-04-14 14:36:51]   "Properties7": "tNO",
+[2026-04-14 14:36:51]   "Properties8": "tNO",
+[2026-04-14 14:36:51]   "Properties9": "tNO",
+[2026-04-14 14:36:51]   "Properties10": "tNO",
+[2026-04-14 14:36:51]   "Properties11": "tNO",
+[2026-04-14 14:36:51]   "Properties12": "tNO",
+[2026-04-14 14:36:51]   "Properties13": "tNO",
+[2026-04-14 14:36:51]   "Properties14": "tNO",
+[2026-04-14 14:36:51]   "Properties15": "tNO",
+[2026-04-14 14:36:51]   "Properties16": "tNO",
+[2026-04-14 14:36:51]   "Properties17": "tNO",
+[2026-04-14 14:36:51]   "Properties18": "tNO",
+[2026-04-14 14:36:51]   "Properties19": "tNO",
+[2026-04-14 14:36:51]   "Properties20": "tNO",
+[2026-04-14 14:36:51]   "Properties21": "tNO",
+[2026-04-14 14:36:51]   "Properties22": "tNO",
+[2026-04-14 14:36:51]   "Properties23": "tNO",
+[2026-04-14 14:36:51]   "Properties24": "tNO",
+[2026-04-14 14:36:51]   "Properties25": "tNO",
+[2026-04-14 14:36:51]   "Properties26": "tNO",
+[2026-04-14 14:36:51]   "Properties27": "tNO",
+[2026-04-14 14:36:51]   "Properties28": "tNO",
+[2026-04-14 14:36:51]   "Properties29": "tNO",
+[2026-04-14 14:36:51]   "Properties30": "tNO",
+[2026-04-14 14:36:51]   "Properties31": "tNO",
+[2026-04-14 14:36:51]   "Properties32": "tNO",
+[2026-04-14 14:36:51]   "Properties33": "tNO",
+[2026-04-14 14:36:51]   "Properties34": "tNO",
+[2026-04-14 14:36:51]   "Properties35": "tNO",
+[2026-04-14 14:36:51]   "Properties36": "tNO",
+[2026-04-14 14:36:51]   "Properties37": "tNO",
+[2026-04-14 14:36:51]   "Properties38": "tNO",
+[2026-04-14 14:36:51]   "Properties39": "tNO",
+[2026-04-14 14:36:51]   "Properties40": "tNO",
+[2026-04-14 14:36:51]   "Properties41": "tNO",
+[2026-04-14 14:36:51]   "Properties42": "tNO",
+[2026-04-14 14:36:51]   "Properties43": "tNO",
+[2026-04-14 14:36:51]   "Properties44": "tNO",
+[2026-04-14 14:36:51]   "Properties45": "tNO",
+[2026-04-14 14:36:51]   "Properties46": "tNO",
+[2026-04-14 14:36:51]   "Properties47": "tNO",
+[2026-04-14 14:36:51]   "Properties48": "tNO",
+[2026-04-14 14:36:51]   "Properties49": "tNO",
+[2026-04-14 14:36:51]   "Properties50": "tNO",
+[2026-04-14 14:36:51]   "Properties51": "tNO",
+[2026-04-14 14:36:51]   "Properties52": "tNO",
+[2026-04-14 14:36:51]   "Properties53": "tNO",
+[2026-04-14 14:36:51]   "Properties54": "tNO",
+[2026-04-14 14:36:51]   "Properties55": "tNO",
+[2026-04-14 14:36:51]   "Properties56": "tNO",
+[2026-04-14 14:36:51]   "Properties57": "tNO",
+[2026-04-14 14:36:51]   "Properties58": "tNO",
+[2026-04-14 14:36:51]   "Properties59": "tNO",
+[2026-04-14 14:36:51]   "Properties60": "tNO",
+[2026-04-14 14:36:51]   "Properties61": "tNO",
+[2026-04-14 14:36:51]   "Properties62": "tNO",
+[2026-04-14 14:36:51]   "Properties63": "tNO",
+[2026-04-14 14:36:51]   "Properties64": "tNO",
+[2026-04-14 14:36:51]   "CompanyRegistrationNumber": null,
+[2026-04-14 14:36:51]   "VerificationNumber": null,
+[2026-04-14 14:36:51]   "DiscountBaseObject": "dgboNone",
+[2026-04-14 14:36:51]   "DiscountRelations": "dgrLowestDiscount",
+[2026-04-14 14:36:51]   "TypeReport": "atCompany",
+[2026-04-14 14:36:51]   "ThresholdOverlook": "tNO",
+[2026-04-14 14:36:51]   "SurchargeOverlook": "tNO",
+[2026-04-14 14:36:51]   "DownPaymentInterimAccount": null,
+[2026-04-14 14:36:51]   "OperationCode347": "ocSalesOrServicesRevenues",
+[2026-04-14 14:36:51]   "InsuranceOperation347": "tNO",
+[2026-04-14 14:36:51]   "HierarchicalDeduction": "tNO",
+[2026-04-14 14:36:51]   "ShaamGroup": "sgServicesAndAsset",
+[2026-04-14 14:36:51]   "WithholdingTaxCertified": "tNO",
+[2026-04-14 14:36:51]   "BookkeepingCertified": "tNO",
+[2026-04-14 14:36:51]   "PlanningGroup": null,
+[2026-04-14 14:36:51]   "Affiliate": "tNO",
+[2026-04-14 14:36:51]   "Industry": null,
+[2026-04-14 14:36:51]   "VatIDNum": null,
+[2026-04-14 14:36:51]   "DatevAccount": null,
+[2026-04-14 14:36:51]   "DatevFirstDataEntry": "tYES",
+[2026-04-14 14:36:51]   "UseShippedGoodsAccount": "tYES",
+[2026-04-14 14:36:51]   "GTSRegNo": null,
+[2026-04-14 14:36:51]   "GTSBankAccountNo": null,
+[2026-04-14 14:36:51]   "GTSBillingAddrTel": null,
+[2026-04-14 14:36:51]   "ETaxWebSite": null,
+[2026-04-14 14:36:51]   "HouseBankIBAN": "",
+[2026-04-14 14:36:51]   "VATRegistrationNumber": null,
+[2026-04-14 14:36:51]   "RepresentativeName": null,
+[2026-04-14 14:36:51]   "IndustryType": null,
+[2026-04-14 14:36:51]   "BusinessType": null,
+[2026-04-14 14:36:51]   "Series": 1,
+[2026-04-14 14:36:51]   "AutomaticPosting": "apNo",
+[2026-04-14 14:36:51]   "InterestAccount": null,
+[2026-04-14 14:36:51]   "FeeAccount": null,
+[2026-04-14 14:36:51]   "CampaignNumber": null,
+[2026-04-14 14:36:51]   "AliasName": null,
+[2026-04-14 14:36:51]   "DefaultBlanketAgreementNumber": null,
+[2026-04-14 14:36:51]   "EffectiveDiscount": "dgrLowestDiscount",
+[2026-04-14 14:36:51]   "NoDiscounts": "tNO",
+[2026-04-14 14:36:51]   "EffectivePrice": "epDefaultPriority",
+[2026-04-14 14:36:51]   "EffectivePriceConsidersPriceBeforeDiscount": "tNO",
+[2026-04-14 14:36:51]   "GlobalLocationNumber": null,
+[2026-04-14 14:36:51]   "EDISenderID": null,
+[2026-04-14 14:36:51]   "EDIRecipientID": null,
+[2026-04-14 14:36:51]   "ResidenNumber": "rntSpanishFiscalID",
+[2026-04-14 14:36:51]   "RelationshipCode": null,
+[2026-04-14 14:36:51]   "RelationshipDateFrom": null,
+[2026-04-14 14:36:51]   "RelationshipDateTill": null,
+[2026-04-14 14:36:51]   "UnifiedFederalTaxID": null,
+[2026-04-14 14:36:51]   "AttachmentEntry": null,
+[2026-04-14 14:36:51]   "TypeOfOperation": null,
+[2026-04-14 14:36:51]   "EndorsableChecksFromBP": "tYES",
+[2026-04-14 14:36:51]   "AcceptsEndorsedChecks": "tNO",
+[2026-04-14 14:36:51]   "OwnerCode": null,
+[2026-04-14 14:36:51]   "BlockSendingMarketingContent": "tNO",
+[2026-04-14 14:36:51]   "AgentCode": null,
+[2026-04-14 14:36:51]   "PriceMode": null,
+[2026-04-14 14:36:51]   "EDocGenerationType": null,
+[2026-04-14 14:36:51]   "EDocStreet": null,
+[2026-04-14 14:36:51]   "EDocStreetNumber": null,
+[2026-04-14 14:36:51]   "EDocBuildingNumber": null,
+[2026-04-14 14:36:51]   "EDocZipCode": null,
+[2026-04-14 14:36:51]   "EDocCity": null,
+[2026-04-14 14:36:51]   "EDocCountry": null,
+[2026-04-14 14:36:51]   "EDocDistrict": null,
+[2026-04-14 14:36:51]   "EDocRepresentativeFirstName": null,
+[2026-04-14 14:36:51]   "EDocRepresentativeSurname": null,
+[2026-04-14 14:36:51]   "EDocRepresentativeCompany": null,
+[2026-04-14 14:36:51]   "EDocRepresentativeFiscalCode": null,
+[2026-04-14 14:36:51]   "EDocRepresentativeAdditionalId": null,
+[2026-04-14 14:36:51]   "EDocPECAddress": null,
+[2026-04-14 14:36:51]   "IPACodeForPA": null,
+[2026-04-14 14:36:51]   "UpdateDate": "2026-04-14T00:00:00Z",
+[2026-04-14 14:36:51]   "UpdateTime": "14:36:49",
+[2026-04-14 14:36:51]   "ExemptionMaxAmountValidationType": "emaIndividual",
+[2026-04-14 14:36:51]   "ECommerceMerchantID": null,
+[2026-04-14 14:36:51]   "UseBillToAddrToDetermineTax": "tNO",
+[2026-04-14 14:36:51]   "CreateDate": "2026-04-14T00:00:00Z",
+[2026-04-14 14:36:51]   "CreateTime": "14:36:49",
+[2026-04-14 14:36:51]   "DefaultTransporterEntry": null,
+[2026-04-14 14:36:51]   "DefaultTransporterLineNumber": null,
+[2026-04-14 14:36:51]   "FCERelevant": "tNO",
+[2026-04-14 14:36:51]   "FCEValidateBaseDelivery": "tNO",
+[2026-04-14 14:36:51]   "MainUsage": null,
+[2026-04-14 14:36:51]   "EBooksVATExemptionCause": null,
+[2026-04-14 14:36:51]   "LegalText": null,
+[2026-04-14 14:36:51]   "DataVersion": 1,
+[2026-04-14 14:36:51]   "ExchangeRateForIncomingPayment": "tYES",
+[2026-04-14 14:36:51]   "ExchangeRateForOutgoingPayment": "tYES",
+[2026-04-14 14:36:51]   "CertificateDetails": null,
+[2026-04-14 14:36:51]   "DefaultCurrency": null,
+[2026-04-14 14:36:51]   "EORINumber": null,
+[2026-04-14 14:36:51]   "FCEAsPaymentMeans": "tNO",
+[2026-04-14 14:36:51]   "U_Location": null,
+[2026-04-14 14:36:51]   "U_Dept": null,
+[2026-04-14 14:36:51]   "U_DisCount": 0.0,
+[2026-04-14 14:36:51]   "U_Belong": null,
+[2026-04-14 14:36:51]   "U_Division": "LAG",
+[2026-04-14 14:36:51]   "U_Type": null,
+[2026-04-14 14:36:51]   "U_ShortName": null,
+[2026-04-14 14:36:51]   "U_Prepaid": null,
+[2026-04-14 14:36:51]   "U_LastPay": null,
+[2026-04-14 14:36:51]   "U_ZQ": null,
+[2026-04-14 14:36:51]   "U_LSBM": null,
+[2026-04-14 14:36:51]   "U_ZDDZ": "Y",
+[2026-04-14 14:36:51]   "U_IsSync": "Y",
+[2026-04-14 14:36:51]   "ElectronicProtocols": [],
+[2026-04-14 14:36:51]   "BPAddresses": [
+[2026-04-14 14:36:51]     {
+[2026-04-14 14:36:51]       "AddressName": "BillTo",
+[2026-04-14 14:36:51]       "Street": "Shagamu Ph No: 08161642866 Chen",
+[2026-04-14 14:36:51]       "Block": null,
+[2026-04-14 14:36:51]       "ZipCode": null,
+[2026-04-14 14:36:51]       "City": null,
+[2026-04-14 14:36:51]       "County": null,
+[2026-04-14 14:36:51]       "Country": "CN",
+[2026-04-14 14:36:51]       "State": null,
+[2026-04-14 14:36:51]       "FederalTaxID": null,
+[2026-04-14 14:36:51]       "TaxCode": null,
+[2026-04-14 14:36:51]       "BuildingFloorRoom": null,
+[2026-04-14 14:36:51]       "AddressType": "bo_BillTo",
+[2026-04-14 14:36:51]       "AddressName2": null,
+[2026-04-14 14:36:51]       "AddressName3": null,
+[2026-04-14 14:36:51]       "TypeOfAddress": null,
+[2026-04-14 14:36:51]       "StreetNo": null,
+[2026-04-14 14:36:51]       "BPCode": "LAG0599",
+[2026-04-14 14:36:51]       "RowNum": 0,
+[2026-04-14 14:36:51]       "GlobalLocationNumber": null,
+[2026-04-14 14:36:51]       "Nationality": null,
+[2026-04-14 14:36:51]       "TaxOffice": null,
+[2026-04-14 14:36:51]       "GSTIN": null,
+[2026-04-14 14:36:51]       "GstType": null,
+[2026-04-14 14:36:51]       "CreateDate": "2026-04-14T00:00:00Z",
+[2026-04-14 14:36:51]       "CreateTime": "14:36:49",
+[2026-04-14 14:36:51]       "MYFType": null,
+[2026-04-14 14:36:51]       "TaasEnabled": "tYES"
+[2026-04-14 14:36:51]     }
+[2026-04-14 14:36:51]   ],
+[2026-04-14 14:36:51]   "ContactEmployees": [],
+[2026-04-14 14:36:51]   "BPAccountReceivablePaybleCollection": [
+[2026-04-14 14:36:51]     {
+[2026-04-14 14:36:51]       "AccountType": "bpat_DownPayment",
+[2026-04-14 14:36:51]       "AccountCode": "160001",
+[2026-04-14 14:36:51]       "BPCode": "LAG0599"
+[2026-04-14 14:36:51]     }
+[2026-04-14 14:36:51]   ],
+[2026-04-14 14:36:51]   "BPPaymentMethods": [],
+[2026-04-14 14:36:51]   "BPWithholdingTaxCollection": [],
+[2026-04-14 14:36:51]   "BPPaymentDates": [],
+[2026-04-14 14:36:51]   "BPBranchAssignment": [],
+[2026-04-14 14:36:51]   "BPBankAccounts": [],
+[2026-04-14 14:36:51]   "BPFiscalTaxIDCollection": [],
+[2026-04-14 14:36:51]   "DiscountGroups": [],
+[2026-04-14 14:36:51]   "BPIntrastatExtension": {},
+[2026-04-14 14:36:51]   "BPBlockSendingMarketingContents": [],
+[2026-04-14 14:36:51]   "BPCurrenciesCollection": []
+[2026-04-14 14:36:51] }
+[2026-04-14 15:29:01] [BLACKLIST] IP 66.132.195.107 visited unknown path  with method PRI; blocked for 24 hour(s)
+[2026-04-14 16:09:19] [BLACKLIST] IP 185.93.89.193 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-14 16:09:20] [BLACKLIST] IP 185.93.89.191 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-14 22:11:01] [BLACKLIST] IP 204.76.203.51 visited unknown path //azenv.net/ with method GET; blocked for 24 hour(s)
+[2026-04-14 22:38:11] [BLACKLIST] IP 66.132.195.53 visited unknown path  with method PRI; blocked for 24 hour(s)
+[2026-04-15 00:00:13] [BLACKLIST] IP 5.187.35.142 visited unknown path /../../../../../../etc/passwd with method GET; blocked for 24 hour(s)
+[2026-04-15 02:39:45] [BLACKLIST] IP 66.132.172.177 visited unknown path  with method PRI; blocked for 24 hour(s)
+[2026-04-15 05:26:41] [BLACKLIST] IP 120.46.204.68 visited unknown path /wiki with method HEAD; blocked for 24 hour(s)
+INFO:     Started server process [38880]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62342 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62342 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62362 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62497 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=PAVAN HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=William HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62504 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WILLIAMS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62550 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WILLIAMS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62544 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62718 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63148 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63148 - "GET /process?pwd=Weilin.26&q=SK20260414149 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63149 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:50494 - "GET /process/bpm-link?pwd=Weilin.26&business_key=cd48bd10-8e27-4e5e-9092-dfbb69fd7206 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     16.58.56.214:42258 - "GET / HTTP/1.1" 401 Unauthorized
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+INFO:     16.58.56.214:34956 - "GET / HTTP/1.1" 401 Unauthorized
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+WARNING:  Invalid HTTP request received.
+INFO:     195.178.110.204:50332 - "GET / HTTP/1.0" 401 Unauthorized
+INFO:     127.0.0.1:59527 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59527 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59527 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     45.56.79.53:38773 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     204.76.203.51:45886 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.33.14.197:52471 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.39:41400 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.39:64734 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.172.39:64736 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.39:64764 - "GET /login HTTP/1.1" 403 Forbidden
+INFO:     204.76.203.51:52410 - "GET http%3A//azenv.net/ HTTP/1.1" 403 Forbidden
+INFO:     172.105.128.12:52846 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49279 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49279 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49280 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50004 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Akure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50004 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Akure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50006 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Akure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50006 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50089 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50269 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50269 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50269 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53799 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=A HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53804 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=ADEBAYO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53799 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Adebayo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53844 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=ADEBAYO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53844 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53844 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     204.76.203.51:34628 - "GET http%3A//azenv.net/ HTTP/1.1" 403 Forbidden
+INFO:     172.104.11.51:13898 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.228.53.157:21610 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55288 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55289 - "GET /customer/create HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:55447 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55904 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57734 - "GET /customer/region-data?pwd=Weilin.26&region=GMB HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57736 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=GOMBE+GMB0012 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57736 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=GMB0012 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Wisdom HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WISDOM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WISDOM HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58146 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58147 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58149 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     85.217.140.51:57042 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     1.92.150.19:23631 - "HEAD /login HTTP/1.1" 404 Not Found
+INFO:     1.92.150.19:53908 - "GET /login HTTP/1.1" 403 Forbidden
+INFO:     195.140.214.25:10530 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     204.76.203.51:44300 - "GET http%3A//azenv.net/ HTTP/1.1" 403 Forbidden
+INFO:     110.87.174.86:12810 - "GET /master-status HTTP/1.1" 404 Not Found
+INFO:     36.106.166.216:43624 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     58.19.83.58:52185 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     204.76.203.51:57056 - "GET http%3A//azenv.net/ HTTP/1.1" 403 Forbidden
+INFO:     139.9.198.112:49298 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     3.130.168.2:46976 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     3.130.168.2:46972 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     139.9.198.112:50139 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:50140 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:50145 - "GET /process/search?pwd=Weilin.26&q=SR20260415008 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:52041 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52041 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     172.236.228.222:6596 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     50.116.26.161:49946 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     104.233.147.30:35574 - "GET / HTTP/1.0" 401 Unauthorized
+INFO:     104.233.147.30:35810 - "GET /nice%20ports%2C/Trinity.txt.bak HTTP/1.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     104.233.147.30:35852 - "OPTIONS / HTTP/1.0" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     107.149.122.7:44316 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     107.149.122.7:44402 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     104.207.60.33:49739 - "GET /druid/index.html HTTP/1.1" 404 Not Found
+INFO:     104.207.61.165:46485 - "GET /prod-api/v2/api-docs HTTP/1.1" 404 Not Found
+INFO:     104.207.61.165:46485 - "GET /v2/api-docs HTTP/1.1" 403 Forbidden
+INFO:     104.207.55.124:63483 - "GET /swagger/v1/swagger.json HTTP/1.1" 404 Not Found
+INFO:     104.207.55.124:63483 - "GET /swagger/docs/v1 HTTP/1.1" 403 Forbidden
+INFO:     104.207.55.124:63483 - "GET /api/swagger.json HTTP/1.1" 403 Forbidden
+INFO:     104.207.55.124:63483 - "GET /v3/api-docs HTTP/1.1" 403 Forbidden
+INFO:     45.79.207.181:46439 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:59826 - "GET /customer/region-data?pwd=Weilin.26&region=AKU HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60204 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WILLIAMS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60550 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=ADEBAYO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60550 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=ADEBAYO HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60550 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60552 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     27.219.145.63:57695 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     27.219.145.63:57695 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     27.219.145.63:57696 - "GET /accounts?pwd=Weilin.26 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.45:39436 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.172.45:39448 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+Exception in callback _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)
+handle: <Handle _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 274, in _data_received
+    self._protocol.data_received(data)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 175, in data_received
+    self.handle_events()
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 184, in handle_events
+    self.send_400_response(msg)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 307, in send_400_response
+    output = self.conn.send(event)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 538, in send
+    data_list = self.send_with_data_passthrough(event)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 563, in send_with_data_passthrough
+    self._process_event(self.our_role, event)
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 284, in _process_event
+    self._cstate.process_event(role, type(event), server_switch_event)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 291, in process_event
+    self._fire_event_triggered_transitions(role, _event_type)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 309, in _fire_event_triggered_transitions
+    raise LocalProtocolError(
+h11._util.LocalProtocolError: can't handle event type Response when role=SERVER and state=MUST_CLOSE
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.45:18414 - "GET /sitemap.xml HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+INFO:     139.9.198.112:65321 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:65322 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:65326 - "GET /process/search?pwd=Weilin.26&q=SR20260415008 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:65344 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:65345 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:65348 - "GET /process/search?pwd=Weilin.26&q=SR20260415008 HTTP/1.1" 200 OK
+INFO:     172.104.11.46:16424 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     194.88.98.90:57835 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     139.9.198.112:50859 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:50861 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:50865 - "GET /process/search?pwd=Weilin.26&q=SR20260415008 HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+INFO:     193.124.20.252:6966 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     193.124.20.246:5704 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.93.89.190:20535 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.93.89.191:44793 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     110.177.178.55:26490 - "HEAD http%3A//110.242.68.4/ HTTP/1.1" 404 Not Found
+INFO:     118.212.123.241:54055 - "GET http%3A//www.epochtimes.com/ HTTP/1.1" 404 Not Found
+INFO:     150.255.178.205:57097 - "GET http%3A//www.wujieliulan.com/ HTTP/1.1" 404 Not Found
+INFO:     101.68.47.234:12353 - "GET http%3A//dongtaiwang.com/ HTTP/1.1" 404 Not Found
+INFO:     123.233.238.41:20558 - "GET http%3A//www.rfa.org/english/ HTTP/1.1" 404 Not Found
+INFO:     123.178.210.224:27045 - "GET http%3A//www.soso.com/ HTTP/1.1" 404 Not Found
+INFO:     36.106.166.209:62789 - "CONNECT www.voanews.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     58.19.141.101:29890 - "CONNECT cn.bing.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     171.37.46.176:36281 - "CONNECT www.so.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     123.163.114.222:28891 - "CONNECT www.baidu.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     172.236.119.165:37446 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     193.124.20.253:60095 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     16.58.56.214:54546 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     16.58.56.214:39160 - "GET / HTTP/1.1" 401 Unauthorized
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:62505 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62505 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62505 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62799 - "GET /customer/region-data?pwd=Weilin.26&region=GMB HTTP/1.1" 200 OK
+INFO:     139.9.198.112:49253 - "GET /process/bpm-link?pwd=Weilin.26&record_id=94485&business_key=20481c1c-c75e-4ccc-8f8b-840f73dd78d6&sn=SK20251117338 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     139.9.198.112:51924 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:51925 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:51932 - "GET /process/search?pwd=Weilin.26&q=SO20260319101 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:51956 - "GET /process/capabilities?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:51957 - "GET /sap/command/meta?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:51960 - "GET /process/search?pwd=Weilin.26&q=SO20260319101 HTTP/1.1" 200 OK
+INFO:     27.219.145.63:63845 - "GET /process?pwd=Weilin.26 HTTP/1.1" 403 Forbidden
+INFO:     27.219.145.63:63845 - "GET /favicon.ico HTTP/1.1" 403 Forbidden
+ 22:14:07]   "U_Division": "LAG",
+[2026-04-15 22:14:07]   "U_ZDDZ": "Y",
+[2026-04-15 22:14:07]   "U_IsSync": "Y"
+[2026-04-15 22:14:07] }
+[2026-04-15 22:14:14] [CUSTOMER] Create response
+[2026-04-15 22:14:14] {
+[2026-04-15 22:14:14]   "odata.metadata": "https://hanab1:50000/b1s/v1/$metadata#BusinessPartners/@Element",
+[2026-04-15 22:14:14]   "odata.etag": "W/\"356A192B7913B04C54574D18C28D46E6395428AB\"",
+[2026-04-15 22:14:14]   "CardCode": "LAG0600",
+[2026-04-15 22:14:14]   "CardName": "LAG-Serito commercial",
+[2026-04-15 22:14:14]   "CardType": "cCustomer",
+[2026-04-15 22:14:14]   "GroupCode": 105,
+[2026-04-15 22:14:14]   "Address": null,
+[2026-04-15 22:14:14]   "ZipCode": null,
+[2026-04-15 22:14:14]   "MailAddress": null,
+[2026-04-15 22:14:14]   "MailZipCode": null,
+[2026-04-15 22:14:14]   "Phone1": "234 803 666 9690",
+[2026-04-15 22:14:14]   "Phone2": null,
+[2026-04-15 22:14:14]   "Fax": null,
+[2026-04-15 22:14:14]   "ContactPerson": null,
+[2026-04-15 22:14:14]   "Notes": null,
+[2026-04-15 22:14:14]   "PayTermsGrpCode": -1,
+[2026-04-15 22:14:14]   "CreditLimit": 0.0,
+[2026-04-15 22:14:14]   "MaxCommitment": 0.0,
+[2026-04-15 22:14:14]   "DiscountPercent": 0.0,
+[2026-04-15 22:14:14]   "VatLiable": "vLiable",
+[2026-04-15 22:14:14]   "FederalTaxID": null,
+[2026-04-15 22:14:14]   "DeductibleAtSource": "tNO",
+[2026-04-15 22:14:14]   "DeductionPercent": 0.0,
+[2026-04-15 22:14:14]   "DeductionValidUntil": null,
+[2026-04-15 22:14:14]   "PriceListNum": 1,
+[2026-04-15 22:14:14]   "IntrestRatePercent": 0.0,
+[2026-04-15 22:14:14]   "CommissionPercent": 0.0,
+[2026-04-15 22:14:14]   "CommissionGroupCode": 0,
+[2026-04-15 22:14:14]   "FreeText": null,
+[2026-04-15 22:14:14]   "SalesPersonCode": 70,
+[2026-04-15 22:14:14]   "Currency": "NGN",
+[2026-04-15 22:14:14]   "RateDiffAccount": null,
+[2026-04-15 22:14:14]   "Cellular": null,
+[2026-04-15 22:14:14]   "AvarageLate": null,
+[2026-04-15 22:14:14]   "City": null,
+[2026-04-15 22:14:14]   "County": null,
+[2026-04-15 22:14:14]   "Country": "CN",
+[2026-04-15 22:14:14]   "MailCity": null,
+[2026-04-15 22:14:14]   "MailCounty": null,
+[2026-04-15 22:14:14]   "MailCountry": null,
+[2026-04-15 22:14:14]   "EmailAddress": null,
+[2026-04-15 22:14:14]   "Picture": null,
+[2026-04-15 22:14:14]   "DefaultAccount": null,
+[2026-04-15 22:14:14]   "DefaultBranch": null,
+[2026-04-15 22:14:14]   "DefaultBankCode": "-1",
+[2026-04-15 22:14:14]   "AdditionalID": null,
+[2026-04-15 22:14:14]   "Pager": null,
+[2026-04-15 22:14:14]   "FatherCard": null,
+[2026-04-15 22:14:14]   "CardForeignName": null,
+[2026-04-15 22:14:14]   "FatherType": "cPayments_sum",
+[2026-04-15 22:14:14]   "DeductionOffice": null,
+[2026-04-15 22:14:14]   "ExportCode": null,
+[2026-04-15 22:14:14]   "MinIntrest": 0.0,
+[2026-04-15 22:14:14]   "CurrentAccountBalance": 0.0,
+[2026-04-15 22:14:14]   "OpenDeliveryNotesBalance": 0.0,
+[2026-04-15 22:14:14]   "OpenOrdersBalance": 0.0,
+[2026-04-15 22:14:14]   "OpenChecksBalance": 0.0,
+[2026-04-15 22:14:14]   "VatGroup": null,
+[2026-04-15 22:14:14]   "ShippingType": null,
+[2026-04-15 22:14:14]   "Password": null,
+[2026-04-15 22:14:14]   "Indicator": null,
+[2026-04-15 22:14:14]   "IBAN": null,
+[2026-04-15 22:14:14]   "CreditCardCode": -1,
+[2026-04-15 22:14:14]   "CreditCardNum": null,
+[2026-04-15 22:14:14]   "CreditCardExpiration": null,
+[2026-04-15 22:14:14]   "DebitorAccount": "160001",
+[2026-04-15 22:14:14]   "OpenOpportunities": null,
+[2026-04-15 22:14:14]   "Valid": "tYES",
+[2026-04-15 22:14:14]   "ValidFrom": null,
+[2026-04-15 22:14:14]   "ValidTo": null,
+[2026-04-15 22:14:14]   "ValidRemarks": null,
+[2026-04-15 22:14:14]   "Frozen": "tNO",
+[2026-04-15 22:14:14]   "FrozenFrom": null,
+[2026-04-15 22:14:14]   "FrozenTo": null,
+[2026-04-15 22:14:14]   "FrozenRemarks": null,
+[2026-04-15 22:14:14]   "Block": null,
+[2026-04-15 22:14:14]   "BillToState": null,
+[2026-04-15 22:14:14]   "ShipToState": null,
+[2026-04-15 22:14:14]   "ExemptNum": null,
+[2026-04-15 22:14:14]   "Priority": -1,
+[2026-04-15 22:14:14]   "FormCode1099": null,
+[2026-04-15 22:14:14]   "Box1099": null,
+[2026-04-15 22:14:14]   "PeymentMethodCode": null,
+[2026-04-15 22:14:14]   "BackOrder": "tYES",
+[2026-04-15 22:14:14]   "PartialDelivery": "tYES",
+[2026-04-15 22:14:14]   "BlockDunning": "tNO",
+[2026-04-15 22:14:14]   "BankCountry": null,
+[2026-04-15 22:14:14]   "HouseBank": null,
+[2026-04-15 22:14:14]   "HouseBankCountry": null,
+[2026-04-15 22:14:14]   "HouseBankAccount": null,
+[2026-04-15 22:14:14]   "ShipToDefault": null,
+[2026-04-15 22:14:14]   "DunningLevel": null,
+[2026-04-15 22:14:14]   "DunningDate": null,
+[2026-04-15 22:14:14]   "CollectionAuthorization": "tNO",
+[2026-04-15 22:14:14]   "DME": null,
+[2026-04-15 22:14:14]   "InstructionKey": null,
+[2026-04-15 22:14:14]   "SinglePayment": "tNO",
+[2026-04-15 22:14:14]   "ISRBillerID": null,
+[2026-04-15 22:14:14]   "PaymentBlock": "tNO",
+[2026-04-15 22:14:14]   "ReferenceDetails": null,
+[2026-04-15 22:14:14]   "HouseBankBranch": null,
+[2026-04-15 22:14:14]   "OwnerIDNumber": null,
+[2026-04-15 22:14:14]   "PaymentBlockDescription": -1,
+[2026-04-15 22:14:14]   "TaxExemptionLetterNum": null,
+[2026-04-15 22:14:14]   "MaxAmountOfExemption": 0.0,
+[2026-04-15 22:14:14]   "ExemptionValidityDateFrom": null,
+[2026-04-15 22:14:14]   "ExemptionValidityDateTo": null,
+[2026-04-15 22:14:14]   "LinkedBusinessPartner": null,
+[2026-04-15 22:14:14]   "LastMultiReconciliationNum": null,
+[2026-04-15 22:14:14]   "DeferredTax": "tNO",
+[2026-04-15 22:14:14]   "Equalization": "tNO",
+[2026-04-15 22:14:14]   "SubjectToWithholdingTax": "boNO",
+[2026-04-15 22:14:14]   "CertificateNumber": null,
+[2026-04-15 22:14:14]   "ExpirationDate": null,
+[2026-04-15 22:14:14]   "NationalInsuranceNum": null,
+[2026-04-15 22:14:14]   "AccrualCriteria": "tNO",
+[2026-04-15 22:14:14]   "WTCode": null,
+[2026-04-15 22:14:14]   "BillToBuildingFloorRoom": null,
+[2026-04-15 22:14:14]   "DownPaymentClearAct": "",
+[2026-04-15 22:14:14]   "ChannelBP": null,
+[2026-04-15 22:14:14]   "DefaultTechnician": null,
+[2026-04-15 22:14:14]   "BilltoDefault": null,
+[2026-04-15 22:14:14]   "CustomerBillofExchangDisc": null,
+[2026-04-15 22:14:14]   "Territory": null,
+[2026-04-15 22:14:14]   "ShipToBuildingFloorRoom": null,
+[2026-04-15 22:14:14]   "CustomerBillofExchangPres": null,
+[2026-04-15 22:14:14]   "ProjectCode": null,
+[2026-04-15 22:14:14]   "VatGroupLatinAmerica": null,
+[2026-04-15 22:14:14]   "DunningTerm": null,
+[2026-04-15 22:14:14]   "Website": null,
+[2026-04-15 22:14:14]   "OtherReceivablePayable": null,
+[2026-04-15 22:14:14]   "BillofExchangeonCollection": null,
+[2026-04-15 22:14:14]   "CompanyPrivate": "cCompany",
+[2026-04-15 22:14:14]   "LanguageCode": 15,
+[2026-04-15 22:14:14]   "UnpaidBillofExchange": null,
+[2026-04-15 22:14:14]   "WithholdingTaxDeductionGroup": -1,
+[2026-04-15 22:14:14]   "ClosingDateProcedureNumber": null,
+[2026-04-15 22:14:14]   "Profession": null,
+[2026-04-15 22:14:14]   "BankChargesAllocationCode": null,
+[2026-04-15 22:14:14]   "TaxRoundingRule": "trr_CompanyDefault",
+[2026-04-15 22:14:14]   "Properties1": "tNO",
+[2026-04-15 22:14:14]   "Properties2": "tNO",
+[2026-04-15 22:14:14]   "Properties3": "tNO",
+[2026-04-15 22:14:14]   "Properties4": "tNO",
+[2026-04-15 22:14:14]   "Properties5": "tNO",
+[2026-04-15 22:14:14]   "Properties6": "tNO",
+[2026-04-15 22:14:14]   "Properties7": "tNO",
+[2026-04-15 22:14:14]   "Properties8": "tNO",
+[2026-04-15 22:14:14]   "Properties9": "tNO",
+[2026-04-15 22:14:14]   "Properties10": "tNO",
+[2026-04-15 22:14:14]   "Properties11": "tNO",
+[2026-04-15 22:14:14]   "Properties12": "tNO",
+[2026-04-15 22:14:14]   "Properties13": "tNO",
+[2026-04-15 22:14:14]   "Properties14": "tNO",
+[2026-04-15 22:14:14]   "Properties15": "tNO",
+[2026-04-15 22:14:14]   "Properties16": "tNO",
+[2026-04-15 22:14:14]   "Properties17": "tNO",
+[2026-04-15 22:14:14]   "Properties18": "tNO",
+[2026-04-15 22:14:14]   "Properties19": "tNO",
+[2026-04-15 22:14:14]   "Properties20": "tNO",
+[2026-04-15 22:14:14]   "Properties21": "tNO",
+[2026-04-15 22:14:14]   "Properties22": "tNO",
+[2026-04-15 22:14:14]   "Properties23": "tNO",
+[2026-04-15 22:14:14]   "Properties24": "tNO",
+[2026-04-15 22:14:14]   "Properties25": "tNO",
+[2026-04-15 22:14:14]   "Properties26": "tNO",
+[2026-04-15 22:14:14]   "Properties27": "tNO",
+[2026-04-15 22:14:14]   "Properties28": "tNO",
+[2026-04-15 22:14:14]   "Properties29": "tNO",
+[2026-04-15 22:14:14]   "Properties30": "tNO",
+[2026-04-15 22:14:14]   "Properties31": "tNO",
+[2026-04-15 22:14:14]   "Properties32": "tNO",
+[2026-04-15 22:14:14]   "Properties33": "tNO",
+[2026-04-15 22:14:14]   "Properties34": "tNO",
+[2026-04-15 22:14:14]   "Properties35": "tNO",
+[2026-04-15 22:14:14]   "Properties36": "tNO",
+[2026-04-15 22:14:14]   "Properties37": "tNO",
+[2026-04-15 22:14:14]   "Properties38": "tNO",
+[2026-04-15 22:14:14]   "Properties39": "tNO",
+[2026-04-15 22:14:14]   "Properties40": "tNO",
+[2026-04-15 22:14:14]   "Properties41": "tNO",
+[2026-04-15 22:14:14]   "Properties42": "tNO",
+[2026-04-15 22:14:14]   "Properties43": "tNO",
+[2026-04-15 22:14:14]   "Properties44": "tNO",
+[2026-04-15 22:14:14]   "Properties45": "tNO",
+[2026-04-15 22:14:14]   "Properties46": "tNO",
+[2026-04-15 22:14:14]   "Properties47": "tNO",
+[2026-04-15 22:14:14]   "Properties48": "tNO",
+[2026-04-15 22:14:14]   "Properties49": "tNO",
+[2026-04-15 22:14:14]   "Properties50": "tNO",
+[2026-04-15 22:14:14]   "Properties51": "tNO",
+[2026-04-15 22:14:14]   "Properties52": "tNO",
+[2026-04-15 22:14:14]   "Properties53": "tNO",
+[2026-04-15 22:14:14]   "Properties54": "tNO",
+[2026-04-15 22:14:14]   "Properties55": "tNO",
+[2026-04-15 22:14:14]   "Properties56": "tNO",
+[2026-04-15 22:14:14]   "Properties57": "tNO",
+[2026-04-15 22:14:14]   "Properties58": "tNO",
+[2026-04-15 22:14:14]   "Properties59": "tNO",
+[2026-04-15 22:14:14]   "Properties60": "tNO",
+[2026-04-15 22:14:14]   "Properties61": "tNO",
+[2026-04-15 22:14:14]   "Properties62": "tNO",
+[2026-04-15 22:14:14]   "Properties63": "tNO",
+[2026-04-15 22:14:14]   "Properties64": "tNO",
+[2026-04-15 22:14:14]   "CompanyRegistrationNumber": null,
+[2026-04-15 22:14:14]   "VerificationNumber": null,
+[2026-04-15 22:14:14]   "DiscountBaseObject": "dgboNone",
+[2026-04-15 22:14:14]   "DiscountRelations": "dgrLowestDiscount",
+[2026-04-15 22:14:14]   "TypeReport": "atCompany",
+[2026-04-15 22:14:14]   "ThresholdOverlook": "tNO",
+[2026-04-15 22:14:14]   "SurchargeOverlook": "tNO",
+[2026-04-15 22:14:14]   "DownPaymentInterimAccount": null,
+[2026-04-15 22:14:14]   "OperationCode347": "ocSalesOrServicesRevenues",
+[2026-04-15 22:14:14]   "InsuranceOperation347": "tNO",
+[2026-04-15 22:14:14]   "HierarchicalDeduction": "tNO",
+[2026-04-15 22:14:14]   "ShaamGroup": "sgServicesAndAsset",
+[2026-04-15 22:14:14]   "WithholdingTaxCertified": "tNO",
+[2026-04-15 22:14:14]   "BookkeepingCertified": "tNO",
+[2026-04-15 22:14:14]   "PlanningGroup": null,
+[2026-04-15 22:14:14]   "Affiliate": "tNO",
+[2026-04-15 22:14:14]   "Industry": null,
+[2026-04-15 22:14:14]   "VatIDNum": null,
+[2026-04-15 22:14:14]   "DatevAccount": null,
+[2026-04-15 22:14:14]   "DatevFirstDataEntry": "tYES",
+[2026-04-15 22:14:14]   "UseShippedGoodsAccount": "tYES",
+[2026-04-15 22:14:14]   "GTSRegNo": null,
+[2026-04-15 22:14:14]   "GTSBankAccountNo": null,
+[2026-04-15 22:14:14]   "GTSBillingAddrTel": null,
+[2026-04-15 22:14:14]   "ETaxWebSite": null,
+[2026-04-15 22:14:14]   "HouseBankIBAN": "",
+[2026-04-15 22:14:14]   "VATRegistrationNumber": null,
+[2026-04-15 22:14:14]   "RepresentativeName": null,
+[2026-04-15 22:14:14]   "IndustryType": null,
+[2026-04-15 22:14:14]   "BusinessType": null,
+[2026-04-15 22:14:14]   "Series": 1,
+[2026-04-15 22:14:14]   "AutomaticPosting": "apNo",
+[2026-04-15 22:14:14]   "InterestAccount": null,
+[2026-04-15 22:14:14]   "FeeAccount": null,
+[2026-04-15 22:14:14]   "CampaignNumber": null,
+[2026-04-15 22:14:14]   "AliasName": null,
+[2026-04-15 22:14:14]   "DefaultBlanketAgreementNumber": null,
+[2026-04-15 22:14:14]   "EffectiveDiscount": "dgrLowestDiscount",
+[2026-04-15 22:14:14]   "NoDiscounts": "tNO",
+[2026-04-15 22:14:14]   "EffectivePrice": "epDefaultPriority",
+[2026-04-15 22:14:14]   "EffectivePriceConsidersPriceBeforeDiscount": "tNO",
+[2026-04-15 22:14:14]   "GlobalLocationNumber": null,
+[2026-04-15 22:14:14]   "EDISenderID": null,
+[2026-04-15 22:14:14]   "EDIRecipientID": null,
+[2026-04-15 22:14:14]   "ResidenNumber": "rntSpanishFiscalID",
+[2026-04-15 22:14:14]   "RelationshipCode": null,
+[2026-04-15 22:14:14]   "RelationshipDateFrom": null,
+[2026-04-15 22:14:14]   "RelationshipDateTill": null,
+[2026-04-15 22:14:14]   "UnifiedFederalTaxID": null,
+[2026-04-15 22:14:14]   "AttachmentEntry": null,
+[2026-04-15 22:14:14]   "TypeOfOperation": null,
+[2026-04-15 22:14:14]   "EndorsableChecksFromBP": "tYES",
+[2026-04-15 22:14:14]   "AcceptsEndorsedChecks": "tNO",
+[2026-04-15 22:14:14]   "OwnerCode": null,
+[2026-04-15 22:14:14]   "BlockSendingMarketingContent": "tNO",
+[2026-04-15 22:14:14]   "AgentCode": null,
+[2026-04-15 22:14:14]   "PriceMode": null,
+[2026-04-15 22:14:14]   "EDocGenerationType": null,
+[2026-04-15 22:14:14]   "EDocStreet": null,
+[2026-04-15 22:14:14]   "EDocStreetNumber": null,
+[2026-04-15 22:14:14]   "EDocBuildingNumber": null,
+[2026-04-15 22:14:14]   "EDocZipCode": null,
+[2026-04-15 22:14:14]   "EDocCity": null,
+[2026-04-15 22:14:14]   "EDocCountry": null,
+[2026-04-15 22:14:14]   "EDocDistrict": null,
+[2026-04-15 22:14:14]   "EDocRepresentativeFirstName": null,
+[2026-04-15 22:14:14]   "EDocRepresentativeSurname": null,
+[2026-04-15 22:14:14]   "EDocRepresentativeCompany": null,
+[2026-04-15 22:14:14]   "EDocRepresentativeFiscalCode": null,
+[2026-04-15 22:14:14]   "EDocRepresentativeAdditionalId": null,
+[2026-04-15 22:14:14]   "EDocPECAddress": null,
+[2026-04-15 22:14:14]   "IPACodeForPA": null,
+[2026-04-15 22:14:14]   "UpdateDate": "2026-04-15T00:00:00Z",
+[2026-04-15 22:14:14]   "UpdateTime": "22:14:13",
+[2026-04-15 22:14:14]   "ExemptionMaxAmountValidationType": "emaIndividual",
+[2026-04-15 22:14:14]   "ECommerceMerchantID": null,
+[2026-04-15 22:14:14]   "UseBillToAddrToDetermineTax": "tNO",
+[2026-04-15 22:14:14]   "CreateDate": "2026-04-15T00:00:00Z",
+[2026-04-15 22:14:14]   "CreateTime": "22:14:13",
+[2026-04-15 22:14:14]   "DefaultTransporterEntry": null,
+[2026-04-15 22:14:14]   "DefaultTransporterLineNumber": null,
+[2026-04-15 22:14:14]   "FCERelevant": "tNO",
+[2026-04-15 22:14:14]   "FCEValidateBaseDelivery": "tNO",
+[2026-04-15 22:14:14]   "MainUsage": null,
+[2026-04-15 22:14:14]   "EBooksVATExemptionCause": null,
+[2026-04-15 22:14:14]   "LegalText": null,
+[2026-04-15 22:14:14]   "DataVersion": 1,
+[2026-04-15 22:14:14]   "ExchangeRateForIncomingPayment": "tYES",
+[2026-04-15 22:14:14]   "ExchangeRateForOutgoingPayment": "tYES",
+[2026-04-15 22:14:14]   "CertificateDetails": null,
+[2026-04-15 22:14:14]   "DefaultCurrency": null,
+[2026-04-15 22:14:14]   "EORINumber": null,
+[2026-04-15 22:14:14]   "FCEAsPaymentMeans": "tNO",
+[2026-04-15 22:14:14]   "U_Location": null,
+[2026-04-15 22:14:14]   "U_Dept": null,
+[2026-04-15 22:14:14]   "U_DisCount": 0.0,
+[2026-04-15 22:14:14]   "U_Belong": null,
+[2026-04-15 22:14:14]   "U_Division": "LAG",
+[2026-04-15 22:14:14]   "U_Type": null,
+[2026-04-15 22:14:14]   "U_ShortName": null,
+[2026-04-15 22:14:14]   "U_Prepaid": null,
+[2026-04-15 22:14:14]   "U_LastPay": null,
+[2026-04-15 22:14:14]   "U_ZQ": null,
+[2026-04-15 22:14:14]   "U_LSBM": null,
+[2026-04-15 22:14:14]   "U_ZDDZ": "Y",
+[2026-04-15 22:14:14]   "U_IsSync": "Y",
+[2026-04-15 22:14:14]   "ElectronicProtocols": [],
+[2026-04-15 22:14:14]   "BPAddresses": [],
+[2026-04-15 22:14:14]   "ContactEmployees": [],
+[2026-04-15 22:14:14]   "BPAccountReceivablePaybleCollection": [
+[2026-04-15 22:14:14]     {
+[2026-04-15 22:14:14]       "AccountType": "bpat_DownPayment",
+[2026-04-15 22:14:14]       "AccountCode": "160001",
+[2026-04-15 22:14:14]       "BPCode": "LAG0600"
+[2026-04-15 22:14:14]     }
+[2026-04-15 22:14:14]   ],
+[2026-04-15 22:14:14]   "BPPaymentMethods": [],
+[2026-04-15 22:14:14]   "BPWithholdingTaxCollection": [],
+[2026-04-15 22:14:14]   "BPPaymentDates": [],
+[2026-04-15 22:14:14]   "BPBranchAssignment": [],
+[2026-04-15 22:14:14]   "BPBankAccounts": [],
+[2026-04-15 22:14:14]   "BPFiscalTaxIDCollection": [],
+[2026-04-15 22:14:14]   "DiscountGroups": [],
+[2026-04-15 22:14:14]   "BPIntrastatExtension": {},
+[2026-04-15 22:14:14]   "BPBlockSendingMarketingContents": [],
+[2026-04-15 22:14:14]   "BPCurrenciesCollection": []
+[2026-04-15 22:14:14] }
+[2026-04-15 23:45:15] [CUSTOMER] Failed to build payload: invalid literal for int() with base 10: 'GOMBE GMB0012'
+[2026-04-15 23:45:15] [CUSTOMER] Pre-check payload
+[2026-04-15 23:45:15] {
+[2026-04-15 23:45:15]   "_blocked": true,
+[2026-04-15 23:45:15]   "message": "Resolve blocking validation issues before building the SAP BusinessPartners payload."
+[2026-04-15 23:45:15] }
+[2026-04-15 23:45:33] [CUSTOMER] Pre-check payload
+[2026-04-15 23:45:33] {
+[2026-04-15 23:45:33]   "CardCode": "GMB0012",
+[2026-04-15 23:45:33]   "CardName": "AB MAI TAYA",
+[2026-04-15 23:45:33]   "CardType": "cCustomer",
+[2026-04-15 23:45:33]   "GroupCode": 127,
+[2026-04-15 23:45:33]   "Currency": "NGN",
+[2026-04-15 23:45:33]   "SalesPersonCode": 31,
+[2026-04-15 23:45:33]   "PayTermsGrpCode": -1,
+[2026-04-15 23:45:33]   "PriceListNum": 1,
+[2026-04-15 23:45:33]   "Country": "CN",
+[2026-04-15 23:45:33]   "Valid": "tYES",
+[2026-04-15 23:45:33]   "Frozen": "tNO",
+[2026-04-15 23:45:33]   "U_Division": "GMB",
+[2026-04-15 23:45:33]   "U_ZDDZ": "Y",
+[2026-04-15 23:45:33]   "U_IsSync": "Y",
+[2026-04-15 23:45:33]   "BPAddresses": [
+[2026-04-15 23:45:33]     {
+[2026-04-15 23:45:33]       "AddressName": "BillTo",
+[2026-04-15 23:45:33]       "AddressType": "bo_BillTo",
+[2026-04-15 23:45:33]       "Street": "GOMBE GMB0012",
+[2026-04-15 23:45:33]       "Block": null,
+[2026-04-15 23:45:33]       "City": null,
+[2026-04-15 23:45:33]       "County": null,
+[2026-04-15 23:45:33]       "Country": "CN",
+[2026-04-15 23:45:33]       "ZipCode": null
+[2026-04-15 23:45:33]     }
+[2026-04-15 23:45:33]   ]
+[2026-04-15 23:45:33] }
+[2026-04-15 23:45:42] [CUSTOMER] Create response
+[2026-04-15 23:45:42] {
+[2026-04-15 23:45:42]   "odata.metadata": "https://hanab1:50000/b1s/v1/$metadata#BusinessPartners/@Element",
+[2026-04-15 23:45:42]   "odata.etag": "W/\"356A192B7913B04C54574D18C28D46E6395428AB\"",
+[2026-04-15 23:45:42]   "CardCode": "GMB0012",
+[2026-04-15 23:45:42]   "CardName": "AB MAI TAYA",
+[2026-04-15 23:45:42]   "CardType": "cCustomer",
+[2026-04-15 23:45:42]   "GroupCode": 127,
+[2026-04-15 23:45:42]   "Address": "GOMBE GMB0012",
+[2026-04-15 23:45:42]   "ZipCode": null,
+[2026-04-15 23:45:42]   "MailAddress": null,
+[2026-04-15 23:45:42]   "MailZipCode": null,
+[2026-04-15 23:45:42]   "Phone1": null,
+[2026-04-15 23:45:42]   "Phone2": null,
+[2026-04-15 23:45:42]   "Fax": null,
+[2026-04-15 23:45:42]   "ContactPerson": null,
+[2026-04-15 23:45:42]   "Notes": null,
+[2026-04-15 23:45:42]   "PayTermsGrpCode": -1,
+[2026-04-15 23:45:42]   "CreditLimit": 0.0,
+[2026-04-15 23:45:42]   "MaxCommitment": 0.0,
+[2026-04-15 23:45:42]   "DiscountPercent": 0.0,
+[2026-04-15 23:45:42]   "VatLiable": "vLiable",
+[2026-04-15 23:45:42]   "FederalTaxID": null,
+[2026-04-15 23:45:42]   "DeductibleAtSource": "tNO",
+[2026-04-15 23:45:42]   "DeductionPercent": 0.0,
+[2026-04-15 23:45:42]   "DeductionValidUntil": null,
+[2026-04-15 23:45:42]   "PriceListNum": 1,
+[2026-04-15 23:45:42]   "IntrestRatePercent": 0.0,
+[2026-04-15 23:45:42]   "CommissionPercent": 0.0,
+[2026-04-15 23:45:42]   "CommissionGroupCode": 0,
+[2026-04-15 23:45:42]   "FreeText": null,
+[2026-04-15 23:45:42]   "SalesPersonCode": 31,
+[2026-04-15 23:45:42]   "Currency": "NGN",
+[2026-04-15 23:45:42]   "RateDiffAccount": null,
+[2026-04-15 23:45:42]   "Cellular": null,
+[2026-04-15 23:45:42]   "AvarageLate": null,
+[2026-04-15 23:45:42]   "City": null,
+[2026-04-15 23:45:42]   "County": null,
+[2026-04-15 23:45:42]   "Country": "CN",
+[2026-04-15 23:45:42]   "MailCity": null,
+[2026-04-15 23:45:42]   "MailCounty": null,
+[2026-04-15 23:45:42]   "MailCountry": null,
+[2026-04-15 23:45:42]   "EmailAddress": null,
+[2026-04-15 23:45:42]   "Picture": null,
+[2026-04-15 23:45:42]   "DefaultAccount": null,
+[2026-04-15 23:45:42]   "DefaultBranch": null,
+[2026-04-15 23:45:42]   "DefaultBankCode": "-1",
+[2026-04-15 23:45:42]   "AdditionalID": null,
+[2026-04-15 23:45:42]   "Pager": null,
+[2026-04-15 23:45:42]   "FatherCard": null,
+[2026-04-15 23:45:42]   "CardForeignName": null,
+[2026-04-15 23:45:42]   "FatherType": "cPayments_sum",
+[2026-04-15 23:45:42]   "DeductionOffice": null,
+[2026-04-15 23:45:42]   "ExportCode": null,
+[2026-04-15 23:45:42]   "MinIntrest": 0.0,
+[2026-04-15 23:45:42]   "CurrentAccountBalance": 0.0,
+[2026-04-15 23:45:42]   "OpenDeliveryNotesBalance": 0.0,
+[2026-04-15 23:45:42]   "OpenOrdersBalance": 0.0,
+[2026-04-15 23:45:42]   "OpenChecksBalance": 0.0,
+[2026-04-15 23:45:42]   "VatGroup": null,
+[2026-04-15 23:45:42]   "ShippingType": null,
+[2026-04-15 23:45:42]   "Password": null,
+[2026-04-15 23:45:42]   "Indicator": null,
+[2026-04-15 23:45:42]   "IBAN": null,
+[2026-04-15 23:45:42]   "CreditCardCode": -1,
+[2026-04-15 23:45:42]   "CreditCardNum": null,
+[2026-04-15 23:45:42]   "CreditCardExpiration": null,
+[2026-04-15 23:45:42]   "DebitorAccount": "160001",
+[2026-04-15 23:45:42]   "OpenOpportunities": null,
+[2026-04-15 23:45:42]   "Valid": "tYES",
+[2026-04-15 23:45:42]   "ValidFrom": null,
+[2026-04-15 23:45:42]   "ValidTo": null,
+[2026-04-15 23:45:42]   "ValidRemarks": null,
+[2026-04-15 23:45:42]   "Frozen": "tNO",
+[2026-04-15 23:45:42]   "FrozenFrom": null,
+[2026-04-15 23:45:42]   "FrozenTo": null,
+[2026-04-15 23:45:42]   "FrozenRemarks": null,
+[2026-04-15 23:45:42]   "Block": null,
+[2026-04-15 23:45:42]   "BillToState": null,
+[2026-04-15 23:45:42]   "ShipToState": null,
+[2026-04-15 23:45:42]   "ExemptNum": null,
+[2026-04-15 23:45:42]   "Priority": -1,
+[2026-04-15 23:45:42]   "FormCode1099": null,
+[2026-04-15 23:45:42]   "Box1099": null,
+[2026-04-15 23:45:42]   "PeymentMethodCode": null,
+[2026-04-15 23:45:42]   "BackOrder": "tYES",
+[2026-04-15 23:45:42]   "PartialDelivery": "tYES",
+[2026-04-15 23:45:42]   "BlockDunning": "tNO",
+[2026-04-15 23:45:42]   "BankCountry": null,
+[2026-04-15 23:45:42]   "HouseBank": null,
+[2026-04-15 23:45:42]   "HouseBankCountry": null,
+[2026-04-15 23:45:42]   "HouseBankAccount": null,
+[2026-04-15 23:45:42]   "ShipToDefault": null,
+[2026-04-15 23:45:42]   "DunningLevel": null,
+[2026-04-15 23:45:42]   "DunningDate": null,
+[2026-04-15 23:45:42]   "CollectionAuthorization": "tNO",
+[2026-04-15 23:45:42]   "DME": null,
+[2026-04-15 23:45:42]   "InstructionKey": null,
+[2026-04-15 23:45:42]   "SinglePayment": "tNO",
+[2026-04-15 23:45:42]   "ISRBillerID": null,
+[2026-04-15 23:45:42]   "PaymentBlock": "tNO",
+[2026-04-15 23:45:42]   "ReferenceDetails": null,
+[2026-04-15 23:45:42]   "HouseBankBranch": null,
+[2026-04-15 23:45:42]   "OwnerIDNumber": null,
+[2026-04-15 23:45:42]   "PaymentBlockDescription": -1,
+[2026-04-15 23:45:42]   "TaxExemptionLetterNum": null,
+[2026-04-15 23:45:42]   "MaxAmountOfExemption": 0.0,
+[2026-04-15 23:45:42]   "ExemptionValidityDateFrom": null,
+[2026-04-15 23:45:42]   "ExemptionValidityDateTo": null,
+[2026-04-15 23:45:42]   "LinkedBusinessPartner": null,
+[2026-04-15 23:45:42]   "LastMultiReconciliationNum": null,
+[2026-04-15 23:45:42]   "DeferredTax": "tNO",
+[2026-04-15 23:45:42]   "Equalization": "tNO",
+[2026-04-15 23:45:42]   "SubjectToWithholdingTax": "boNO",
+[2026-04-15 23:45:42]   "CertificateNumber": null,
+[2026-04-15 23:45:42]   "ExpirationDate": null,
+[2026-04-15 23:45:42]   "NationalInsuranceNum": null,
+[2026-04-15 23:45:42]   "AccrualCriteria": "tNO",
+[2026-04-15 23:45:42]   "WTCode": null,
+[2026-04-15 23:45:42]   "BillToBuildingFloorRoom": "",
+[2026-04-15 23:45:42]   "DownPaymentClearAct": "",
+[2026-04-15 23:45:42]   "ChannelBP": null,
+[2026-04-15 23:45:42]   "DefaultTechnician": null,
+[2026-04-15 23:45:42]   "BilltoDefault": "BillTo",
+[2026-04-15 23:45:42]   "CustomerBillofExchangDisc": null,
+[2026-04-15 23:45:42]   "Territory": null,
+[2026-04-15 23:45:42]   "ShipToBuildingFloorRoom": null,
+[2026-04-15 23:45:42]   "CustomerBillofExchangPres": null,
+[2026-04-15 23:45:42]   "ProjectCode": null,
+[2026-04-15 23:45:42]   "VatGroupLatinAmerica": null,
+[2026-04-15 23:45:42]   "DunningTerm": null,
+[2026-04-15 23:45:42]   "Website": null,
+[2026-04-15 23:45:42]   "OtherReceivablePayable": null,
+[2026-04-15 23:45:42]   "BillofExchangeonCollection": null,
+[2026-04-15 23:45:42]   "CompanyPrivate": "cCompany",
+[2026-04-15 23:45:42]   "LanguageCode": 15,
+[2026-04-15 23:45:42]   "UnpaidBillofExchange": null,
+[2026-04-15 23:45:42]   "WithholdingTaxDeductionGroup": -1,
+[2026-04-15 23:45:42]   "ClosingDateProcedureNumber": null,
+[2026-04-15 23:45:42]   "Profession": null,
+[2026-04-15 23:45:42]   "BankChargesAllocationCode": null,
+[2026-04-15 23:45:42]   "TaxRoundingRule": "trr_CompanyDefault",
+[2026-04-15 23:45:42]   "Properties1": "tNO",
+[2026-04-15 23:45:42]   "Properties2": "tNO",
+[2026-04-15 23:45:42]   "Properties3": "tNO",
+[2026-04-15 23:45:42]   "Properties4": "tNO",
+[2026-04-15 23:45:42]   "Properties5": "tNO",
+[2026-04-15 23:45:42]   "Properties6": "tNO",
+[2026-04-15 23:45:42]   "Properties7": "tNO",
+[2026-04-15 23:45:42]   "Properties8": "tNO",
+[2026-04-15 23:45:42]   "Properties9": "tNO",
+[2026-04-15 23:45:42]   "Properties10": "tNO",
+[2026-04-15 23:45:42]   "Properties11": "tNO",
+[2026-04-15 23:45:42]   "Properties12": "tNO",
+[2026-04-15 23:45:42]   "Properties13": "tNO",
+[2026-04-15 23:45:42]   "Properties14": "tNO",
+[2026-04-15 23:45:42]   "Properties15": "tNO",
+[2026-04-15 23:45:42]   "Properties16": "tNO",
+[2026-04-15 23:45:42]   "Properties17": "tNO",
+[2026-04-15 23:45:42]   "Properties18": "tNO",
+[2026-04-15 23:45:42]   "Properties19": "tNO",
+[2026-04-15 23:45:42]   "Properties20": "tNO",
+[2026-04-15 23:45:42]   "Properties21": "tNO",
+[2026-04-15 23:45:42]   "Properties22": "tNO",
+[2026-04-15 23:45:42]   "Properties23": "tNO",
+[2026-04-15 23:45:42]   "Properties24": "tNO",
+[2026-04-15 23:45:42]   "Properties25": "tNO",
+[2026-04-15 23:45:42]   "Properties26": "tNO",
+[2026-04-15 23:45:42]   "Properties27": "tNO",
+[2026-04-15 23:45:42]   "Properties28": "tNO",
+[2026-04-15 23:45:42]   "Properties29": "tNO",
+[2026-04-15 23:45:42]   "Properties30": "tNO",
+[2026-04-15 23:45:42]   "Properties31": "tNO",
+[2026-04-15 23:45:42]   "Properties32": "tNO",
+[2026-04-15 23:45:42]   "Properties33": "tNO",
+[2026-04-15 23:45:42]   "Properties34": "tNO",
+[2026-04-15 23:45:42]   "Properties35": "tNO",
+[2026-04-15 23:45:42]   "Properties36": "tNO",
+[2026-04-15 23:45:42]   "Properties37": "tNO",
+[2026-04-15 23:45:42]   "Properties38": "tNO",
+[2026-04-15 23:45:42]   "Properties39": "tNO",
+[2026-04-15 23:45:42]   "Properties40": "tNO",
+[2026-04-15 23:45:42]   "Properties41": "tNO",
+[2026-04-15 23:45:42]   "Properties42": "tNO",
+[2026-04-15 23:45:42]   "Properties43": "tNO",
+[2026-04-15 23:45:42]   "Properties44": "tNO",
+[2026-04-15 23:45:42]   "Properties45": "tNO",
+[2026-04-15 23:45:42]   "Properties46": "tNO",
+[2026-04-15 23:45:42]   "Properties47": "tNO",
+[2026-04-15 23:45:42]   "Properties48": "tNO",
+[2026-04-15 23:45:42]   "Properties49": "tNO",
+[2026-04-15 23:45:42]   "Properties50": "tNO",
+[2026-04-15 23:45:42]   "Properties51": "tNO",
+[2026-04-15 23:45:42]   "Properties52": "tNO",
+[2026-04-15 23:45:42]   "Properties53": "tNO",
+[2026-04-15 23:45:42]   "Properties54": "tNO",
+[2026-04-15 23:45:42]   "Properties55": "tNO",
+[2026-04-15 23:45:42]   "Properties56": "tNO",
+[2026-04-15 23:45:42]   "Properties57": "tNO",
+[2026-04-15 23:45:42]   "Properties58": "tNO",
+[2026-04-15 23:45:42]   "Properties59": "tNO",
+[2026-04-15 23:45:42]   "Properties60": "tNO",
+[2026-04-15 23:45:42]   "Properties61": "tNO",
+[2026-04-15 23:45:42]   "Properties62": "tNO",
+[2026-04-15 23:45:42]   "Properties63": "tNO",
+[2026-04-15 23:45:42]   "Properties64": "tNO",
+[2026-04-15 23:45:42]   "CompanyRegistrationNumber": null,
+[2026-04-15 23:45:42]   "VerificationNumber": null,
+[2026-04-15 23:45:42]   "DiscountBaseObject": "dgboNone",
+[2026-04-15 23:45:42]   "DiscountRelations": "dgrLowestDiscount",
+[2026-04-15 23:45:42]   "TypeReport": "atCompany",
+[2026-04-15 23:45:42]   "ThresholdOverlook": "tNO",
+[2026-04-15 23:45:42]   "SurchargeOverlook": "tNO",
+[2026-04-15 23:45:42]   "DownPaymentInterimAccount": null,
+[2026-04-15 23:45:42]   "OperationCode347": "ocSalesOrServicesRevenues",
+[2026-04-15 23:45:42]   "InsuranceOperation347": "tNO",
+[2026-04-15 23:45:42]   "HierarchicalDeduction": "tNO",
+[2026-04-15 23:45:42]   "ShaamGroup": "sgServicesAndAsset",
+[2026-04-15 23:45:42]   "WithholdingTaxCertified": "tNO",
+[2026-04-15 23:45:42]   "BookkeepingCertified": "tNO",
+[2026-04-15 23:45:42]   "PlanningGroup": null,
+[2026-04-15 23:45:42]   "Affiliate": "tNO",
+[2026-04-15 23:45:42]   "Industry": null,
+[2026-04-15 23:45:42]   "VatIDNum": null,
+[2026-04-15 23:45:42]   "DatevAccount": null,
+[2026-04-15 23:45:42]   "DatevFirstDataEntry": "tYES",
+[2026-04-15 23:45:42]   "UseShippedGoodsAccount": "tYES",
+[2026-04-15 23:45:42]   "GTSRegNo": null,
+[2026-04-15 23:45:42]   "GTSBankAccountNo": null,
+[2026-04-15 23:45:42]   "GTSBillingAddrTel": null,
+[2026-04-15 23:45:42]   "ETaxWebSite": null,
+[2026-04-15 23:45:42]   "HouseBankIBAN": "",
+[2026-04-15 23:45:42]   "VATRegistrationNumber": null,
+[2026-04-15 23:45:42]   "RepresentativeName": null,
+[2026-04-15 23:45:42]   "IndustryType": null,
+[2026-04-15 23:45:42]   "BusinessType": null,
+[2026-04-15 23:45:42]   "Series": 1,
+[2026-04-15 23:45:42]   "AutomaticPosting": "apNo",
+[2026-04-15 23:45:42]   "InterestAccount": null,
+[2026-04-15 23:45:42]   "FeeAccount": null,
+[2026-04-15 23:45:42]   "CampaignNumber": null,
+[2026-04-15 23:45:42]   "AliasName": null,
+[2026-04-15 23:45:42]   "DefaultBlanketAgreementNumber": null,
+[2026-04-15 23:45:42]   "EffectiveDiscount": "dgrLowestDiscount",
+[2026-04-15 23:45:42]   "NoDiscounts": "tNO",
+[2026-04-15 23:45:42]   "EffectivePrice": "epDefaultPriority",
+[2026-04-15 23:45:42]   "EffectivePriceConsidersPriceBeforeDiscount": "tNO",
+[2026-04-15 23:45:42]   "GlobalLocationNumber": null,
+[2026-04-15 23:45:42]   "EDISenderID": null,
+[2026-04-15 23:45:42]   "EDIRecipientID": null,
+[2026-04-15 23:45:42]   "ResidenNumber": "rntSpanishFiscalID",
+[2026-04-15 23:45:42]   "RelationshipCode": null,
+[2026-04-15 23:45:42]   "RelationshipDateFrom": null,
+[2026-04-15 23:45:42]   "RelationshipDateTill": null,
+[2026-04-15 23:45:42]   "UnifiedFederalTaxID": null,
+[2026-04-15 23:45:42]   "AttachmentEntry": null,
+[2026-04-15 23:45:42]   "TypeOfOperation": null,
+[2026-04-15 23:45:42]   "EndorsableChecksFromBP": "tYES",
+[2026-04-15 23:45:42]   "AcceptsEndorsedChecks": "tNO",
+[2026-04-15 23:45:42]   "OwnerCode": null,
+[2026-04-15 23:45:42]   "BlockSendingMarketingContent": "tNO",
+[2026-04-15 23:45:42]   "AgentCode": null,
+[2026-04-15 23:45:42]   "PriceMode": null,
+[2026-04-15 23:45:42]   "EDocGenerationType": null,
+[2026-04-15 23:45:42]   "EDocStreet": null,
+[2026-04-15 23:45:42]   "EDocStreetNumber": null,
+[2026-04-15 23:45:42]   "EDocBuildingNumber": null,
+[2026-04-15 23:45:42]   "EDocZipCode": null,
+[2026-04-15 23:45:42]   "EDocCity": null,
+[2026-04-15 23:45:42]   "EDocCountry": null,
+[2026-04-15 23:45:42]   "EDocDistrict": null,
+[2026-04-15 23:45:42]   "EDocRepresentativeFirstName": null,
+[2026-04-15 23:45:42]   "EDocRepresentativeSurname": null,
+[2026-04-15 23:45:42]   "EDocRepresentativeCompany": null,
+[2026-04-15 23:45:42]   "EDocRepresentativeFiscalCode": null,
+[2026-04-15 23:45:42]   "EDocRepresentativeAdditionalId": null,
+[2026-04-15 23:45:42]   "EDocPECAddress": null,
+[2026-04-15 23:45:42]   "IPACodeForPA": null,
+[2026-04-15 23:45:42]   "UpdateDate": "2026-04-15T00:00:00Z",
+[2026-04-15 23:45:42]   "UpdateTime": "23:45:41",
+[2026-04-15 23:45:42]   "ExemptionMaxAmountValidationType": "emaIndividual",
+[2026-04-15 23:45:42]   "ECommerceMerchantID": null,
+[2026-04-15 23:45:42]   "UseBillToAddrToDetermineTax": "tNO",
+[2026-04-15 23:45:42]   "CreateDate": "2026-04-15T00:00:00Z",
+[2026-04-15 23:45:42]   "CreateTime": "23:45:41",
+[2026-04-15 23:45:42]   "DefaultTransporterEntry": null,
+[2026-04-15 23:45:42]   "DefaultTransporterLineNumber": null,
+[2026-04-15 23:45:42]   "FCERelevant": "tNO",
+[2026-04-15 23:45:42]   "FCEValidateBaseDelivery": "tNO",
+[2026-04-15 23:45:42]   "MainUsage": null,
+[2026-04-15 23:45:42]   "EBooksVATExemptionCause": null,
+[2026-04-15 23:45:42]   "LegalText": null,
+[2026-04-15 23:45:42]   "DataVersion": 1,
+[2026-04-15 23:45:42]   "ExchangeRateForIncomingPayment": "tYES",
+[2026-04-15 23:45:42]   "ExchangeRateForOutgoingPayment": "tYES",
+[2026-04-15 23:45:42]   "CertificateDetails": null,
+[2026-04-15 23:45:42]   "DefaultCurrency": null,
+[2026-04-15 23:45:42]   "EORINumber": null,
+[2026-04-15 23:45:42]   "FCEAsPaymentMeans": "tNO",
+[2026-04-15 23:45:42]   "U_Location": null,
+[2026-04-15 23:45:42]   "U_Dept": null,
+[2026-04-15 23:45:42]   "U_DisCount": 0.0,
+[2026-04-15 23:45:42]   "U_Belong": null,
+[2026-04-15 23:45:42]   "U_Division": "GMB",
+[2026-04-15 23:45:42]   "U_Type": null,
+[2026-04-15 23:45:42]   "U_ShortName": null,
+[2026-04-15 23:45:42]   "U_Prepaid": null,
+[2026-04-15 23:45:42]   "U_LastPay": null,
+[2026-04-15 23:45:42]   "U_ZQ": null,
+[2026-04-15 23:45:42]   "U_LSBM": null,
+[2026-04-15 23:45:42]   "U_ZDDZ": "Y",
+[2026-04-15 23:45:42]   "U_IsSync": "Y",
+[2026-04-15 23:45:42]   "ElectronicProtocols": [],
+[2026-04-15 23:45:42]   "BPAddresses": [
+[2026-04-15 23:45:42]     {
+[2026-04-15 23:45:42]       "AddressName": "BillTo",
+[2026-04-15 23:45:42]       "Street": "GOMBE GMB0012",
+[2026-04-15 23:45:42]       "Block": null,
+[2026-04-15 23:45:42]       "ZipCode": null,
+[2026-04-15 23:45:42]       "City": null,
+[2026-04-15 23:45:42]       "County": null,
+[2026-04-15 23:45:42]       "Country": "CN",
+[2026-04-15 23:45:42]       "State": null,
+[2026-04-15 23:45:42]       "FederalTaxID": null,
+[2026-04-15 23:45:42]       "TaxCode": null,
+[2026-04-15 23:45:42]       "BuildingFloorRoom": null,
+[2026-04-15 23:45:42]       "AddressType": "bo_BillTo",
+[2026-04-15 23:45:42]       "AddressName2": null,
+[2026-04-15 23:45:42]       "AddressName3": null,
+[2026-04-15 23:45:42]       "TypeOfAddress": null,
+[2026-04-15 23:45:42]       "StreetNo": null,
+[2026-04-15 23:45:42]       "BPCode": "GMB0012",
+[2026-04-15 23:45:42]       "RowNum": 0,
+[2026-04-15 23:45:42]       "GlobalLocationNumber": null,
+[2026-04-15 23:45:42]       "Nationality": null,
+[2026-04-15 23:45:42]       "TaxOffice": null,
+[2026-04-15 23:45:42]       "GSTIN": null,
+[2026-04-15 23:45:42]       "GstType": null,
+[2026-04-15 23:45:42]       "CreateDate": "2026-04-15T00:00:00Z",
+[2026-04-15 23:45:42]       "CreateTime": "23:45:41",
+[2026-04-15 23:45:42]       "MYFType": null,
+[2026-04-15 23:45:42]       "TaasEnabled": "tYES"
+[2026-04-15 23:45:42]     }
+[2026-04-15 23:45:42]   ],
+[2026-04-15 23:45:42]   "ContactEmployees": [],
+[2026-04-15 23:45:42]   "BPAccountReceivablePaybleCollection": [
+[2026-04-15 23:45:42]     {
+[2026-04-15 23:45:42]       "AccountType": "bpat_DownPayment",
+[2026-04-15 23:45:42]       "AccountCode": "160001",
+[2026-04-15 23:45:42]       "BPCode": "GMB0012"
+[2026-04-15 23:45:42]     }
+[2026-04-15 23:45:42]   ],
+[2026-04-15 23:45:42]   "BPPaymentMethods": [],
+[2026-04-15 23:45:42]   "BPWithholdingTaxCollection": [],
+[2026-04-15 23:45:42]   "BPPaymentDates": [],
+[2026-04-15 23:45:42]   "BPBranchAssignment": [],
+[2026-04-15 23:45:42]   "BPBankAccounts": [],
+[2026-04-15 23:45:42]   "BPFiscalTaxIDCollection": [],
+[2026-04-15 23:45:42]   "DiscountGroups": [],
+[2026-04-15 23:45:42]   "BPIntrastatExtension": {},
+[2026-04-15 23:45:42]   "BPBlockSendingMarketingContents": [],
+[2026-04-15 23:45:42]   "BPCurrenciesCollection": []
+[2026-04-15 23:45:42] }
+[2026-04-16 00:53:04] [BLACKLIST] IP 1.92.150.19 visited unknown path /login with method HEAD; blocked for 24 hour(s)
+[2026-04-16 07:15:02] [BLACKLIST] IP 110.87.174.86 visited unknown path /master-status with method GET; blocked for 24 hour(s)
+[2026-04-16 15:06:10] [BLACKLIST] IP 104.233.147.30 visited unknown path /nice ports,/Trinity.txt.bak with method GET; blocked for 24 hour(s)
+[2026-04-16 15:14:37] [BLACKLIST] IP 104.207.60.33 visited unknown path /druid/index.html with method GET; blocked for 24 hour(s)
+[2026-04-16 15:14:38] [BLACKLIST] IP 104.207.61.165 visited unknown path /prod-api/v2/api-docs with method GET; blocked for 24 hour(s)
+[2026-04-16 15:14:46] [BLACKLIST] IP 104.207.55.124 visited unknown path /swagger/v1/swagger.json with method GET; blocked for 24 hour(s)
+[2026-04-16 17:22:10] [CUSTOMER] Pre-check payload
+[2026-04-16 17:22:10] {
+[2026-04-16 17:22:10]   "CardCode": "AKU0018",
+[2026-04-16 17:22:10]   "CardName": "AKU-Serito commercial",
+[2026-04-16 17:22:10]   "CardType": "cCustomer",
+[2026-04-16 17:22:10]   "GroupCode": 126,
+[2026-04-16 17:22:10]   "Currency": "NGN",
+[2026-04-16 17:22:10]   "Phone1": "+234 803 666 9690",
+[2026-04-16 17:22:10]   "SalesPersonCode": 70,
+[2026-04-16 17:22:10]   "PayTermsGrpCode": -1,
+[2026-04-16 17:22:10]   "PriceListNum": 1,
+[2026-04-16 17:22:10]   "Country": "CN",
+[2026-04-16 17:22:10]   "Valid": "tYES",
+[2026-04-16 17:22:10]   "Frozen": "tNO",
+[2026-04-16 17:22:10]   "U_Division": "AKU",
+[2026-04-16 17:22:10]   "U_ZDDZ": "Y",
+[2026-04-16 17:22:10]   "U_IsSync": "Y"
+[2026-04-16 17:22:10] }
+[2026-04-16 17:22:25] [CUSTOMER] Create response
+[2026-04-16 17:22:25] {
+[2026-04-16 17:22:25]   "odata.metadata": "https://hanab1:50000/b1s/v1/$metadata#BusinessPartners/@Element",
+[2026-04-16 17:22:25]   "odata.etag": "W/\"356A192B7913B04C54574D18C28D46E6395428AB\"",
+[2026-04-16 17:22:25]   "CardCode": "AKU0018",
+[2026-04-16 17:22:25]   "CardName": "AKU-Serito commercial",
+[2026-04-16 17:22:25]   "CardType": "cCustomer",
+[2026-04-16 17:22:25]   "GroupCode": 126,
+[2026-04-16 17:22:25]   "Address": null,
+[2026-04-16 17:22:25]   "ZipCode": null,
+[2026-04-16 17:22:25]   "MailAddress": null,
+[2026-04-16 17:22:25]   "MailZipCode": null,
+[2026-04-16 17:22:25]   "Phone1": "+234 803 666 9690",
+[2026-04-16 17:22:25]   "Phone2": null,
+[2026-04-16 17:22:25]   "Fax": null,
+[2026-04-16 17:22:25]   "ContactPerson": null,
+[2026-04-16 17:22:25]   "Notes": null,
+[2026-04-16 17:22:25]   "PayTermsGrpCode": -1,
+[2026-04-16 17:22:25]   "CreditLimit": 0.0,
+[2026-04-16 17:22:25]   "MaxCommitment": 0.0,
+[2026-04-16 17:22:25]   "DiscountPercent": 0.0,
+[2026-04-16 17:22:25]   "VatLiable": "vLiable",
+[2026-04-16 17:22:25]   "FederalTaxID": null,
+[2026-04-16 17:22:25]   "DeductibleAtSource": "tNO",
+[2026-04-16 17:22:25]   "DeductionPercent": 0.0,
+[2026-04-16 17:22:25]   "DeductionValidUntil": null,
+[2026-04-16 17:22:25]   "PriceListNum": 1,
+[2026-04-16 17:22:25]   "IntrestRatePercent": 0.0,
+[2026-04-16 17:22:25]   "CommissionPercent": 0.0,
+[2026-04-16 17:22:25]   "CommissionGroupCode": 0,
+[2026-04-16 17:22:25]   "FreeText": null,
+[2026-04-16 17:22:25]   "SalesPersonCode": 70,
+[2026-04-16 17:22:25]   "Currency": "NGN",
+[2026-04-16 17:22:25]   "RateDiffAccount": null,
+[2026-04-16 17:22:25]   "Cellular": null,
+[2026-04-16 17:22:25]   "AvarageLate": null,
+[2026-04-16 17:22:25]   "City": null,
+[2026-04-16 17:22:25]   "County": null,
+[2026-04-16 17:22:25]   "Country": "CN",
+[2026-04-16 17:22:25]   "MailCity": null,
+[2026-04-16 17:22:25]   "MailCounty": null,
+[2026-04-16 17:22:25]   "MailCountry": null,
+[2026-04-16 17:22:25]   "EmailAddress": null,
+[2026-04-16 17:22:25]   "Picture": null,
+[2026-04-16 17:22:25]   "DefaultAccount": null,
+[2026-04-16 17:22:25]   "DefaultBranch": null,
+[2026-04-16 17:22:25]   "DefaultBankCode": "-1",
+[2026-04-16 17:22:25]   "AdditionalID": null,
+[2026-04-16 17:22:25]   "Pager": null,
+[2026-04-16 17:22:25]   "FatherCard": null,
+[2026-04-16 17:22:25]   "CardForeignName": null,
+[2026-04-16 17:22:25]   "FatherType": "cPayments_sum",
+[2026-04-16 17:22:25]   "DeductionOffice": null,
+[2026-04-16 17:22:25]   "ExportCode": null,
+[2026-04-16 17:22:25]   "MinIntrest": 0.0,
+[2026-04-16 17:22:25]   "CurrentAccountBalance": 0.0,
+[2026-04-16 17:22:25]   "OpenDeliveryNotesBalance": 0.0,
+[2026-04-16 17:22:25]   "OpenOrdersBalance": 0.0,
+[2026-04-16 17:22:25]   "OpenChecksBalance": 0.0,
+[2026-04-16 17:22:25]   "VatGroup": null,
+[2026-04-16 17:22:25]   "ShippingType": null,
+[2026-04-16 17:22:25]   "Password": null,
+[2026-04-16 17:22:25]   "Indicator": null,
+[2026-04-16 17:22:25]   "IBAN": null,
+[2026-04-16 17:22:25]   "CreditCardCode": -1,
+[2026-04-16 17:22:25]   "CreditCardNum": null,
+[2026-04-16 17:22:25]   "CreditCardExpiration": null,
+[2026-04-16 17:22:25]   "DebitorAccount": "160001",
+[2026-04-16 17:22:25]   "OpenOpportunities": null,
+[2026-04-16 17:22:25]   "Valid": "tYES",
+[2026-04-16 17:22:25]   "ValidFrom": null,
+[2026-04-16 17:22:25]   "ValidTo": null,
+[2026-04-16 17:22:25]   "ValidRemarks": null,
+[2026-04-16 17:22:25]   "Frozen": "tNO",
+[2026-04-16 17:22:25]   "FrozenFrom": null,
+[2026-04-16 17:22:25]   "FrozenTo": null,
+[2026-04-16 17:22:25]   "FrozenRemarks": null,
+[2026-04-16 17:22:25]   "Block": null,
+[2026-04-16 17:22:25]   "BillToState": null,
+[2026-04-16 17:22:25]   "ShipToState": null,
+[2026-04-16 17:22:25]   "ExemptNum": null,
+[2026-04-16 17:22:25]   "Priority": -1,
+[2026-04-16 17:22:25]   "FormCode1099": null,
+[2026-04-16 17:22:25]   "Box1099": null,
+[2026-04-16 17:22:25]   "PeymentMethodCode": null,
+[2026-04-16 17:22:25]   "BackOrder": "tYES",
+[2026-04-16 17:22:25]   "PartialDelivery": "tYES",
+[2026-04-16 17:22:25]   "BlockDunning": "tNO",
+[2026-04-16 17:22:25]   "BankCountry": null,
+[2026-04-16 17:22:25]   "HouseBank": null,
+[2026-04-16 17:22:25]   "HouseBankCountry": null,
+[2026-04-16 17:22:25]   "HouseBankAccount": null,
+[2026-04-16 17:22:25]   "ShipToDefault": null,
+[2026-04-16 17:22:25]   "DunningLevel": null,
+[2026-04-16 17:22:25]   "DunningDate": null,
+[2026-04-16 17:22:25]   "CollectionAuthorization": "tNO",
+[2026-04-16 17:22:25]   "DME": null,
+[2026-04-16 17:22:25]   "InstructionKey": null,
+[2026-04-16 17:22:25]   "SinglePayment": "tNO",
+[2026-04-16 17:22:25]   "ISRBillerID": null,
+[2026-04-16 17:22:25]   "PaymentBlock": "tNO",
+[2026-04-16 17:22:25]   "ReferenceDetails": null,
+[2026-04-16 17:22:25]   "HouseBankBranch": null,
+[2026-04-16 17:22:25]   "OwnerIDNumber": null,
+[2026-04-16 17:22:25]   "PaymentBlockDescription": -1,
+[2026-04-16 17:22:25]   "TaxExemptionLetterNum": null,
+[2026-04-16 17:22:25]   "MaxAmountOfExemption": 0.0,
+[2026-04-16 17:22:25]   "ExemptionValidityDateFrom": null,
+[2026-04-16 17:22:25]   "ExemptionValidityDateTo": null,
+[2026-04-16 17:22:25]   "LinkedBusinessPartner": null,
+[2026-04-16 17:22:25]   "LastMultiReconciliationNum": null,
+[2026-04-16 17:22:25]   "DeferredTax": "tNO",
+[2026-04-16 17:22:25]   "Equalization": "tNO",
+[2026-04-16 17:22:25]   "SubjectToWithholdingTax": "boNO",
+[2026-04-16 17:22:25]   "CertificateNumber": null,
+[2026-04-16 17:22:25]   "ExpirationDate": null,
+[2026-04-16 17:22:25]   "NationalInsuranceNum": null,
+[2026-04-16 17:22:25]   "AccrualCriteria": "tNO",
+[2026-04-16 17:22:25]   "WTCode": null,
+[2026-04-16 17:22:25]   "BillToBuildingFloorRoom": null,
+[2026-04-16 17:22:25]   "DownPaymentClearAct": "",
+[2026-04-16 17:22:25]   "ChannelBP": null,
+[2026-04-16 17:22:25]   "DefaultTechnician": null,
+[2026-04-16 17:22:25]   "BilltoDefault": null,
+[2026-04-16 17:22:25]   "CustomerBillofExchangDisc": null,
+[2026-04-16 17:22:25]   "Territory": null,
+[2026-04-16 17:22:25]   "ShipToBuildingFloorRoom": null,
+[2026-04-16 17:22:25]   "CustomerBillofExchangPres": null,
+[2026-04-16 17:22:25]   "ProjectCode": null,
+[2026-04-16 17:22:25]   "VatGroupLatinAmerica": null,
+[2026-04-16 17:22:25]   "DunningTerm": null,
+[2026-04-16 17:22:25]   "Website": null,
+[2026-04-16 17:22:25]   "OtherReceivablePayable": null,
+[2026-04-16 17:22:25]   "BillofExchangeonCollection": null,
+[2026-04-16 17:22:25]   "CompanyPrivate": "cCompany",
+[2026-04-16 17:22:25]   "LanguageCode": 15,
+[2026-04-16 17:22:25]   "UnpaidBillofExchange": null,
+[2026-04-16 17:22:25]   "WithholdingTaxDeductionGroup": -1,
+[2026-04-16 17:22:25]   "ClosingDateProcedureNumber": null,
+[2026-04-16 17:22:25]   "Profession": null,
+[2026-04-16 17:22:25]   "BankChargesAllocationCode": null,
+[2026-04-16 17:22:25]   "TaxRoundingRule": "trr_CompanyDefault",
+[2026-04-16 17:22:25]   "Properties1": "tNO",
+[2026-04-16 17:22:25]   "Properties2": "tNO",
+[2026-04-16 17:22:25]   "Properties3": "tNO",
+[2026-04-16 17:22:25]   "Properties4": "tNO",
+[2026-04-16 17:22:25]   "Properties5": "tNO",
+[2026-04-16 17:22:25]   "Properties6": "tNO",
+[2026-04-16 17:22:25]   "Properties7": "tNO",
+[2026-04-16 17:22:25]   "Properties8": "tNO",
+[2026-04-16 17:22:25]   "Properties9": "tNO",
+[2026-04-16 17:22:25]   "Properties10": "tNO",
+[2026-04-16 17:22:25]   "Properties11": "tNO",
+[2026-04-16 17:22:25]   "Properties12": "tNO",
+[2026-04-16 17:22:25]   "Properties13": "tNO",
+[2026-04-16 17:22:25]   "Properties14": "tNO",
+[2026-04-16 17:22:25]   "Properties15": "tNO",
+[2026-04-16 17:22:25]   "Properties16": "tNO",
+[2026-04-16 17:22:25]   "Properties17": "tNO",
+[2026-04-16 17:22:25]   "Properties18": "tNO",
+[2026-04-16 17:22:25]   "Properties19": "tNO",
+[2026-04-16 17:22:25]   "Properties20": "tNO",
+[2026-04-16 17:22:25]   "Properties21": "tNO",
+[2026-04-16 17:22:25]   "Properties22": "tNO",
+[2026-04-16 17:22:25]   "Properties23": "tNO",
+[2026-04-16 17:22:25]   "Properties24": "tNO",
+[2026-04-16 17:22:25]   "Properties25": "tNO",
+[2026-04-16 17:22:25]   "Properties26": "tNO",
+[2026-04-16 17:22:25]   "Properties27": "tNO",
+[2026-04-16 17:22:25]   "Properties28": "tNO",
+[2026-04-16 17:22:25]   "Properties29": "tNO",
+[2026-04-16 17:22:25]   "Properties30": "tNO",
+[2026-04-16 17:22:25]   "Properties31": "tNO",
+[2026-04-16 17:22:25]   "Properties32": "tNO",
+[2026-04-16 17:22:25]   "Properties33": "tNO",
+[2026-04-16 17:22:25]   "Properties34": "tNO",
+[2026-04-16 17:22:25]   "Properties35": "tNO",
+[2026-04-16 17:22:25]   "Properties36": "tNO",
+[2026-04-16 17:22:25]   "Properties37": "tNO",
+[2026-04-16 17:22:25]   "Properties38": "tNO",
+[2026-04-16 17:22:25]   "Properties39": "tNO",
+[2026-04-16 17:22:25]   "Properties40": "tNO",
+[2026-04-16 17:22:25]   "Properties41": "tNO",
+[2026-04-16 17:22:25]   "Properties42": "tNO",
+[2026-04-16 17:22:25]   "Properties43": "tNO",
+[2026-04-16 17:22:25]   "Properties44": "tNO",
+[2026-04-16 17:22:25]   "Properties45": "tNO",
+[2026-04-16 17:22:25]   "Properties46": "tNO",
+[2026-04-16 17:22:25]   "Properties47": "tNO",
+[2026-04-16 17:22:25]   "Properties48": "tNO",
+[2026-04-16 17:22:25]   "Properties49": "tNO",
+[2026-04-16 17:22:25]   "Properties50": "tNO",
+[2026-04-16 17:22:25]   "Properties51": "tNO",
+[2026-04-16 17:22:25]   "Properties52": "tNO",
+[2026-04-16 17:22:25]   "Properties53": "tNO",
+[2026-04-16 17:22:25]   "Properties54": "tNO",
+[2026-04-16 17:22:25]   "Properties55": "tNO",
+[2026-04-16 17:22:25]   "Properties56": "tNO",
+[2026-04-16 17:22:25]   "Properties57": "tNO",
+[2026-04-16 17:22:25]   "Properties58": "tNO",
+[2026-04-16 17:22:25]   "Properties59": "tNO",
+[2026-04-16 17:22:25]   "Properties60": "tNO",
+[2026-04-16 17:22:25]   "Properties61": "tNO",
+[2026-04-16 17:22:25]   "Properties62": "tNO",
+[2026-04-16 17:22:25]   "Properties63": "tNO",
+[2026-04-16 17:22:25]   "Properties64": "tNO",
+[2026-04-16 17:22:25]   "CompanyRegistrationNumber": null,
+[2026-04-16 17:22:25]   "VerificationNumber": null,
+[2026-04-16 17:22:25]   "DiscountBaseObject": "dgboNone",
+[2026-04-16 17:22:25]   "DiscountRelations": "dgrLowestDiscount",
+[2026-04-16 17:22:25]   "TypeReport": "atCompany",
+[2026-04-16 17:22:25]   "ThresholdOverlook": "tNO",
+[2026-04-16 17:22:25]   "SurchargeOverlook": "tNO",
+[2026-04-16 17:22:25]   "DownPaymentInterimAccount": null,
+[2026-04-16 17:22:25]   "OperationCode347": "ocSalesOrServicesRevenues",
+[2026-04-16 17:22:25]   "InsuranceOperation347": "tNO",
+[2026-04-16 17:22:25]   "HierarchicalDeduction": "tNO",
+[2026-04-16 17:22:25]   "ShaamGroup": "sgServicesAndAsset",
+[2026-04-16 17:22:25]   "WithholdingTaxCertified": "tNO",
+[2026-04-16 17:22:25]   "BookkeepingCertified": "tNO",
+[2026-04-16 17:22:25]   "PlanningGroup": null,
+[2026-04-16 17:22:25]   "Affiliate": "tNO",
+[2026-04-16 17:22:25]   "Industry": null,
+[2026-04-16 17:22:25]   "VatIDNum": null,
+[2026-04-16 17:22:25]   "DatevAccount": null,
+[2026-04-16 17:22:25]   "DatevFirstDataEntry": "tYES",
+[2026-04-16 17:22:25]   "UseShippedGoodsAccount": "tYES",
+[2026-04-16 17:22:25]   "GTSRegNo": null,
+[2026-04-16 17:22:25]   "GTSBankAccountNo": null,
+[2026-04-16 17:22:25]   "GTSBillingAddrTel": null,
+[2026-04-16 17:22:25]   "ETaxWebSite": null,
+[2026-04-16 17:22:25]   "HouseBankIBAN": "",
+[2026-04-16 17:22:25]   "VATRegistrationNumber": null,
+[2026-04-16 17:22:25]   "RepresentativeName": null,
+[2026-04-16 17:22:25]   "IndustryType": null,
+[2026-04-16 17:22:25]   "BusinessType": null,
+[2026-04-16 17:22:25]   "Series": 1,
+[2026-04-16 17:22:25]   "AutomaticPosting": "apNo",
+[2026-04-16 17:22:25]   "InterestAccount": null,
+[2026-04-16 17:22:25]   "FeeAccount": null,
+[2026-04-16 17:22:25]   "CampaignNumber": null,
+[2026-04-16 17:22:25]   "AliasName": null,
+[2026-04-16 17:22:25]   "DefaultBlanketAgreementNumber": null,
+[2026-04-16 17:22:25]   "EffectiveDiscount": "dgrLowestDiscount",
+[2026-04-16 17:22:25]   "NoDiscounts": "tNO",
+[2026-04-16 17:22:25]   "EffectivePrice": "epDefaultPriority",
+[2026-04-16 17:22:25]   "EffectivePriceConsidersPriceBeforeDiscount": "tNO",
+[2026-04-16 17:22:25]   "GlobalLocationNumber": null,
+[2026-04-16 17:22:25]   "EDISenderID": null,
+[2026-04-16 17:22:25]   "EDIRecipientID": null,
+[2026-04-16 17:22:25]   "ResidenNumber": "rntSpanishFiscalID",
+[2026-04-16 17:22:25]   "RelationshipCode": null,
+[2026-04-16 17:22:25]   "RelationshipDateFrom": null,
+[2026-04-16 17:22:25]   "RelationshipDateTill": null,
+[2026-04-16 17:22:25]   "UnifiedFederalTaxID": null,
+[2026-04-16 17:22:25]   "AttachmentEntry": null,
+[2026-04-16 17:22:25]   "TypeOfOperation": null,
+[2026-04-16 17:22:25]   "EndorsableChecksFromBP": "tYES",
+[2026-04-16 17:22:25]   "AcceptsEndorsedChecks": "tNO",
+[2026-04-16 17:22:25]   "OwnerCode": null,
+[2026-04-16 17:22:25]   "BlockSendingMarketingContent": "tNO",
+[2026-04-16 17:22:25]   "AgentCode": null,
+[2026-04-16 17:22:25]   "PriceMode": null,
+[2026-04-16 17:22:25]   "EDocGenerationType": null,
+[2026-04-16 17:22:25]   "EDocStreet": null,
+[2026-04-16 17:22:25]   "EDocStreetNumber": null,
+[2026-04-16 17:22:25]   "EDocBuildingNumber": null,
+[2026-04-16 17:22:25]   "EDocZipCode": null,
+[2026-04-16 17:22:25]   "EDocCity": null,
+[2026-04-16 17:22:25]   "EDocCountry": null,
+[2026-04-16 17:22:25]   "EDocDistrict": null,
+[2026-04-16 17:22:25]   "EDocRepresentativeFirstName": null,
+[2026-04-16 17:22:25]   "EDocRepresentativeSurname": null,
+[2026-04-16 17:22:25]   "EDocRepresentativeCompany": null,
+[2026-04-16 17:22:25]   "EDocRepresentativeFiscalCode": null,
+[2026-04-16 17:22:25]   "EDocRepresentativeAdditionalId": null,
+[2026-04-16 17:22:25]   "EDocPECAddress": null,
+[2026-04-16 17:22:25]   "IPACodeForPA": null,
+[2026-04-16 17:22:25]   "UpdateDate": "2026-04-16T00:00:00Z",
+[2026-04-16 17:22:25]   "UpdateTime": "17:22:24",
+[2026-04-16 17:22:25]   "ExemptionMaxAmountValidationType": "emaIndividual",
+[2026-04-16 17:22:25]   "ECommerceMerchantID": null,
+[2026-04-16 17:22:25]   "UseBillToAddrToDetermineTax": "tNO",
+[2026-04-16 17:22:25]   "CreateDate": "2026-04-16T00:00:00Z",
+[2026-04-16 17:22:25]   "CreateTime": "17:22:24",
+[2026-04-16 17:22:25]   "DefaultTransporterEntry": null,
+[2026-04-16 17:22:25]   "DefaultTransporterLineNumber": null,
+[2026-04-16 17:22:25]   "FCERelevant": "tNO",
+[2026-04-16 17:22:25]   "FCEValidateBaseDelivery": "tNO",
+[2026-04-16 17:22:25]   "MainUsage": null,
+[2026-04-16 17:22:25]   "EBooksVATExemptionCause": null,
+[2026-04-16 17:22:25]   "LegalText": null,
+[2026-04-16 17:22:25]   "DataVersion": 1,
+[2026-04-16 17:22:25]   "ExchangeRateForIncomingPayment": "tYES",
+[2026-04-16 17:22:25]   "ExchangeRateForOutgoingPayment": "tYES",
+[2026-04-16 17:22:25]   "CertificateDetails": null,
+[2026-04-16 17:22:25]   "DefaultCurrency": null,
+[2026-04-16 17:22:25]   "EORINumber": null,
+[2026-04-16 17:22:25]   "FCEAsPaymentMeans": "tNO",
+[2026-04-16 17:22:25]   "U_Location": null,
+[2026-04-16 17:22:25]   "U_Dept": null,
+[2026-04-16 17:22:25]   "U_DisCount": 0.0,
+[2026-04-16 17:22:25]   "U_Belong": null,
+[2026-04-16 17:22:25]   "U_Division": "AKU",
+[2026-04-16 17:22:25]   "U_Type": null,
+[2026-04-16 17:22:25]   "U_ShortName": null,
+[2026-04-16 17:22:25]   "U_Prepaid": null,
+[2026-04-16 17:22:25]   "U_LastPay": null,
+[2026-04-16 17:22:25]   "U_ZQ": null,
+[2026-04-16 17:22:25]   "U_LSBM": null,
+[2026-04-16 17:22:25]   "U_ZDDZ": "Y",
+[2026-04-16 17:22:25]   "U_IsSync": "Y",
+[2026-04-16 17:22:25]   "ElectronicProtocols": [],
+[2026-04-16 17:22:25]   "BPAddresses": [],
+[2026-04-16 17:22:25]   "ContactEmployees": [],
+[2026-04-16 17:22:25]   "BPAccountReceivablePaybleCollection": [
+[2026-04-16 17:22:25]     {
+[2026-04-16 17:22:25]       "AccountType": "bpat_DownPayment",
+[2026-04-16 17:22:25]       "AccountCode": "160001",
+[2026-04-16 17:22:25]       "BPCode": "AKU0018"
+[2026-04-16 17:22:25]     }
+[2026-04-16 17:22:25]   ],
+[2026-04-16 17:22:25]   "BPPaymentMethods": [],
+[2026-04-16 17:22:25]   "BPWithholdingTaxCollection": [],
+[2026-04-16 17:22:25]   "BPPaymentDates": [],
+[2026-04-16 17:22:25]   "BPBranchAssignment": [],
+[2026-04-16 17:22:25]   "BPBankAccounts": [],
+[2026-04-16 17:22:25]   "BPFiscalTaxIDCollection": [],
+[2026-04-16 17:22:25]   "DiscountGroups": [],
+[2026-04-16 17:22:25]   "BPIntrastatExtension": {},
+[2026-04-16 17:22:25]   "BPBlockSendingMarketingContents": [],
+[2026-04-16 17:22:25]   "BPCurrenciesCollection": []
+[2026-04-16 17:22:25] }
+[2026-04-16 17:29:16] [BLACKLIST] IP 27.219.145.63 visited unknown path /accounts with method GET; blocked for 24 hour(s)
+[2026-04-16 17:51:08] [BLACKLIST] IP 66.132.172.45 visited unknown path  with method PRI; blocked for 24 hour(s)
+[2026-04-17 02:22:49] [BLACKLIST] IP 185.93.89.190 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 02:22:49] [BLACKLIST] IP 185.93.89.191 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 02:23:01] [BLACKLIST] IP 110.177.178.55 visited unknown path //110.242.68.4/ with method HEAD; blocked for 24 hour(s)
+[2026-04-17 02:23:02] [BLACKLIST] IP 118.212.123.241 visited unknown path //www.epochtimes.com/ with method GET; blocked for 24 hour(s)
+[2026-04-17 02:23:03] [BLACKLIST] IP 150.255.178.205 visited unknown path //www.wujieliulan.com/ with method GET; blocked for 24 hour(s)
+[2026-04-17 02:23:03] [BLACKLIST] IP 101.68.47.234 visited unknown path //dongtaiwang.com/ with method GET; blocked for 24 hour(s)
+[2026-04-17 02:23:04] [BLACKLIST] IP 123.233.238.41 visited unknown path //www.rfa.org/english/ with method GET; blocked for 24 hour(s)
+[2026-04-17 02:23:04] [BLACKLIST] IP 123.178.210.224 visited unknown path //www.soso.com/ with method GET; blocked for 24 hour(s)
+[2026-04-17 02:23:04] [BLACKLIST] IP 36.106.166.209 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 02:23:05] [BLACKLIST] IP 58.19.141.101 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 02:23:05] [BLACKLIST] IP 171.37.46.176 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 02:23:05] [BLACKLIST] IP 123.163.114.222 visited unknown path  with method CONNECT; blocked for 24 hour(s)
+[2026-04-17 11:24:39] [BPM_BRIDGE] Built summary business_key=20481c1c-c75e-4ccc-8f8b-840f73dd78d6 doc_entry=- pay_doc_entry=-
+INFO:     Started server process [34028]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60928 - "GET /customer/create HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:60929 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     27.219.145.63:54201 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     27.219.145.63:54201 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     27.219.145.63:54201 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     69.164.217.74:54705 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     120.46.6.246:13949 - "HEAD /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     120.46.6.246:22052 - "GET /sitemap.xml HTTP/1.1" 403 Forbidden
+INFO:     204.76.203.51:41950 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+INFO:     27.219.145.63:51214 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     27.219.145.63:55945 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WILLIAMS HTTP/1.1" 200 OK
+INFO:     27.219.145.63:55945 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Bharath HTTP/1.1" 200 OK
+INFO:     27.219.145.63:62451 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=BHARATH HTTP/1.1" 200 OK
+INFO:     27.219.145.63:55945 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=BHARATH HTTP/1.1" 200 OK
+INFO:     27.219.145.63:61168 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=BHARATH HTTP/1.1" 200 OK
+INFO:     27.219.145.63:60930 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     27.219.145.63:60930 - "POST /customer/create HTTP/1.1" 502 Bad Gateway
+e": "LAG-Gentec Energy Nigeria Ltd",
+[2026-04-17 14:44:54]   "CardType": "cCustomer",
+[2026-04-17 14:44:54]   "GroupCode": 105,
+[2026-04-17 14:44:54]   "Currency": "NGN",
+[2026-04-17 14:44:54]   "Phone1": "+234 8087854816",
+[2026-04-17 14:44:54]   "SalesPersonCode": 22,
+[2026-04-17 14:44:54]   "PayTermsGrpCode": -1,
+[2026-04-17 14:44:54]   "PriceListNum": 1,
+[2026-04-17 14:44:54]   "Country": "CN",
+[2026-04-17 14:44:54]   "Valid": "tYES",
+[2026-04-17 14:44:54]   "Frozen": "tNO",
+[2026-04-17 14:44:54]   "U_Division": "LAG",
+[2026-04-17 14:44:54]   "U_ZDDZ": "S",
+[2026-04-17 14:44:54]   "U_IsSync": "S"
+[2026-04-17 14:44:54] }
+[2026-04-17 14:45:03] [CUSTOMER] Create failed: HTTP 400: 'S' is not a valid value for property 'U_ZDDZ'. The valid values are: 'Y' - 'Y',  'N' - 'N'
+INFO:     Started server process [81096]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     27.219.145.63:51334 - "POST /customer/create HTTP/1.1" 404 Not Found
+INFO:     27.219.145.63:55829 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     27.219.145.63:57531 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     27.219.145.63:57531 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     27.219.145.63:57531 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     27.219.145.63:59042 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=WILLIAMS HTTP/1.1" 200 OK
+INFO:     27.219.145.63:59042 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=Bharath HTTP/1.1" 200 OK
+INFO:     27.219.145.63:64960 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=BHARATH HTTP/1.1" 200 OK
+INFO:     27.219.145.63:59042 - "GET /customer/sales-person-lookup?pwd=Weilin.26&q=BHARATH HTTP/1.1" 200 OK
+INFO:     27.219.145.63:60703 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     27.219.145.63:57470 - "POST /customer/create HTTP/1.1" 200 OK
+INFO:     27.219.145.63:61174 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     45.56.79.53:57421 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61732 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61733 - "GET /sap/command?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61769 - "GET /sap_list?pwd=Weilin.26 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.108:63754 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.195.108:63794 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.108:24948 - "GET /wiki HTTP/1.1" 403 Forbidden
+INFO:     139.9.198.112:61625 - "GET /process/bpm-link?pwd=Weilin.26&business_key=ab13e8d4-1947-49a4-acce-d47859fd9267 HTTP/1.1" 200 OK
+INFO:     139.9.198.112:61644 - "GET /process/bpm-link?pwd=Weilin.26&business_key=2a682cb3-f67b-4cb0-a246-7bdd97814489 HTTP/1.1" 200 OK
+INFO:     172.236.127.133:65002 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58086 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+"GroupCode": 105,
+[2026-04-17 15:10:11]   "Address": null,
+[2026-04-17 15:10:11]   "ZipCode": null,
+[2026-04-17 15:10:11]   "MailAddress": null,
+[2026-04-17 15:10:11]   "MailZipCode": null,
+[2026-04-17 15:10:11]   "Phone1": "+234 8087854816",
+[2026-04-17 15:10:11]   "Phone2": null,
+[2026-04-17 15:10:11]   "Fax": null,
+[2026-04-17 15:10:11]   "ContactPerson": null,
+[2026-04-17 15:10:11]   "Notes": null,
+[2026-04-17 15:10:11]   "PayTermsGrpCode": -1,
+[2026-04-17 15:10:11]   "CreditLimit": 0.0,
+[2026-04-17 15:10:11]   "MaxCommitment": 0.0,
+[2026-04-17 15:10:11]   "DiscountPercent": 0.0,
+[2026-04-17 15:10:11]   "VatLiable": "vLiable",
+[2026-04-17 15:10:11]   "FederalTaxID": null,
+[2026-04-17 15:10:11]   "DeductibleAtSource": "tNO",
+[2026-04-17 15:10:11]   "DeductionPercent": 0.0,
+[2026-04-17 15:10:11]   "DeductionValidUntil": null,
+[2026-04-17 15:10:11]   "PriceListNum": 1,
+[2026-04-17 15:10:11]   "IntrestRatePercent": 0.0,
+[2026-04-17 15:10:11]   "CommissionPercent": 0.0,
+[2026-04-17 15:10:11]   "CommissionGroupCode": 0,
+[2026-04-17 15:10:11]   "FreeText": null,
+[2026-04-17 15:10:11]   "SalesPersonCode": 22,
+[2026-04-17 15:10:11]   "Currency": "NGN",
+[2026-04-17 15:10:11]   "RateDiffAccount": null,
+[2026-04-17 15:10:11]   "Cellular": null,
+[2026-04-17 15:10:11]   "AvarageLate": null,
+[2026-04-17 15:10:11]   "City": null,
+[2026-04-17 15:10:11]   "County": null,
+[2026-04-17 15:10:11]   "Country": "CN",
+[2026-04-17 15:10:11]   "MailCity": null,
+[2026-04-17 15:10:11]   "MailCounty": null,
+[2026-04-17 15:10:11]   "MailCountry": null,
+[2026-04-17 15:10:11]   "EmailAddress": null,
+[2026-04-17 15:10:11]   "Picture": null,
+[2026-04-17 15:10:11]   "DefaultAccount": null,
+[2026-04-17 15:10:11]   "DefaultBranch": null,
+[2026-04-17 15:10:11]   "DefaultBankCode": "-1",
+[2026-04-17 15:10:11]   "AdditionalID": null,
+[2026-04-17 15:10:11]   "Pager": null,
+[2026-04-17 15:10:11]   "FatherCard": null,
+[2026-04-17 15:10:11]   "CardForeignName": null,
+[2026-04-17 15:10:11]   "FatherType": "cPayments_sum",
+[2026-04-17 15:10:11]   "DeductionOffice": null,
+[2026-04-17 15:10:11]   "ExportCode": null,
+[2026-04-17 15:10:11]   "MinIntrest": 0.0,
+[2026-04-17 15:10:11]   "CurrentAccountBalance": 0.0,
+[2026-04-17 15:10:11]   "OpenDeliveryNotesBalance": 0.0,
+[2026-04-17 15:10:11]   "OpenOrdersBalance": 0.0,
+[2026-04-17 15:10:11]   "OpenChecksBalance": 0.0,
+[2026-04-17 15:10:11]   "VatGroup": null,
+[2026-04-17 15:10:11]   "ShippingType": null,
+[2026-04-17 15:10:11]   "Password": null,
+[2026-04-17 15:10:11]   "Indicator": null,
+[2026-04-17 15:10:11]   "IBAN": null,
+[2026-04-17 15:10:11]   "CreditCardCode": -1,
+[2026-04-17 15:10:11]   "CreditCardNum": null,
+[2026-04-17 15:10:11]   "CreditCardExpiration": null,
+[2026-04-17 15:10:11]   "DebitorAccount": "160001",
+[2026-04-17 15:10:11]   "OpenOpportunities": null,
+[2026-04-17 15:10:11]   "Valid": "tYES",
+[2026-04-17 15:10:11]   "ValidFrom": null,
+[2026-04-17 15:10:11]   "ValidTo": null,
+[2026-04-17 15:10:11]   "ValidRemarks": null,
+[2026-04-17 15:10:11]   "Frozen": "tNO",
+[2026-04-17 15:10:11]   "FrozenFrom": null,
+[2026-04-17 15:10:11]   "FrozenTo": null,
+[2026-04-17 15:10:11]   "FrozenRemarks": null,
+[2026-04-17 15:10:11]   "Block": null,
+[2026-04-17 15:10:11]   "BillToState": null,
+[2026-04-17 15:10:11]   "ShipToState": null,
+[2026-04-17 15:10:11]   "ExemptNum": null,
+[2026-04-17 15:10:11]   "Priority": -1,
+[2026-04-17 15:10:11]   "FormCode1099": null,
+[2026-04-17 15:10:11]   "Box1099": null,
+[2026-04-17 15:10:11]   "PeymentMethodCode": null,
+[2026-04-17 15:10:11]   "BackOrder": "tYES",
+[2026-04-17 15:10:11]   "PartialDelivery": "tYES",
+[2026-04-17 15:10:11]   "BlockDunning": "tNO",
+[2026-04-17 15:10:11]   "BankCountry": null,
+[2026-04-17 15:10:11]   "HouseBank": null,
+[2026-04-17 15:10:11]   "HouseBankCountry": null,
+[2026-04-17 15:10:11]   "HouseBankAccount": null,
+[2026-04-17 15:10:11]   "ShipToDefault": null,
+[2026-04-17 15:10:11]   "DunningLevel": null,
+[2026-04-17 15:10:11]   "DunningDate": null,
+[2026-04-17 15:10:11]   "CollectionAuthorization": "tNO",
+[2026-04-17 15:10:11]   "DME": null,
+[2026-04-17 15:10:11]   "InstructionKey": null,
+[2026-04-17 15:10:11]   "SinglePayment": "tNO",
+[2026-04-17 15:10:11]   "ISRBillerID": null,
+[2026-04-17 15:10:11]   "PaymentBlock": "tNO",
+[2026-04-17 15:10:11]   "ReferenceDetails": null,
+[2026-04-17 15:10:11]   "HouseBankBranch": null,
+[2026-04-17 15:10:11]   "OwnerIDNumber": null,
+[2026-04-17 15:10:11]   "PaymentBlockDescription": -1,
+[2026-04-17 15:10:11]   "TaxExemptionLetterNum": null,
+[2026-04-17 15:10:11]   "MaxAmountOfExemption": 0.0,
+[2026-04-17 15:10:11]   "ExemptionValidityDateFrom": null,
+[2026-04-17 15:10:11]   "ExemptionValidityDateTo": null,
+[2026-04-17 15:10:11]   "LinkedBusinessPartner": null,
+[2026-04-17 15:10:11]   "LastMultiReconciliationNum": null,
+[2026-04-17 15:10:11]   "DeferredTax": "tNO",
+[2026-04-17 15:10:11]   "Equalization": "tNO",
+[2026-04-17 15:10:11]   "SubjectToWithholdingTax": "boNO",
+[2026-04-17 15:10:11]   "CertificateNumber": null,
+[2026-04-17 15:10:11]   "ExpirationDate": null,
+[2026-04-17 15:10:11]   "NationalInsuranceNum": null,
+[2026-04-17 15:10:11]   "AccrualCriteria": "tNO",
+[2026-04-17 15:10:11]   "WTCode": null,
+[2026-04-17 15:10:11]   "BillToBuildingFloorRoom": null,
+[2026-04-17 15:10:11]   "DownPaymentClearAct": "",
+[2026-04-17 15:10:11]   "ChannelBP": null,
+[2026-04-17 15:10:11]   "DefaultTechnician": null,
+[2026-04-17 15:10:11]   "BilltoDefault": null,
+[2026-04-17 15:10:11]   "CustomerBillofExchangDisc": null,
+[2026-04-17 15:10:11]   "Territory": null,
+[2026-04-17 15:10:11]   "ShipToBuildingFloorRoom": null,
+[2026-04-17 15:10:11]   "CustomerBillofExchangPres": null,
+[2026-04-17 15:10:11]   "ProjectCode": null,
+[2026-04-17 15:10:11]   "VatGroupLatinAmerica": null,
+[2026-04-17 15:10:11]   "DunningTerm": null,
+[2026-04-17 15:10:11]   "Website": null,
+[2026-04-17 15:10:11]   "OtherReceivablePayable": null,
+[2026-04-17 15:10:11]   "BillofExchangeonCollection": null,
+[2026-04-17 15:10:11]   "CompanyPrivate": "cCompany",
+[2026-04-17 15:10:11]   "LanguageCode": 15,
+[2026-04-17 15:10:11]   "UnpaidBillofExchange": null,
+[2026-04-17 15:10:11]   "WithholdingTaxDeductionGroup": -1,
+[2026-04-17 15:10:11]   "ClosingDateProcedureNumber": null,
+[2026-04-17 15:10:11]   "Profession": null,
+[2026-04-17 15:10:11]   "BankChargesAllocationCode": null,
+[2026-04-17 15:10:11]   "TaxRoundingRule": "trr_CompanyDefault",
+[2026-04-17 15:10:11]   "Properties1": "tNO",
+[2026-04-17 15:10:11]   "Properties2": "tNO",
+[2026-04-17 15:10:11]   "Properties3": "tNO",
+[2026-04-17 15:10:11]   "Properties4": "tNO",
+[2026-04-17 15:10:11]   "Properties5": "tNO",
+[2026-04-17 15:10:11]   "Properties6": "tNO",
+[2026-04-17 15:10:11]   "Properties7": "tNO",
+[2026-04-17 15:10:11]   "Properties8": "tNO",
+[2026-04-17 15:10:11]   "Properties9": "tNO",
+[2026-04-17 15:10:11]   "Properties10": "tNO",
+[2026-04-17 15:10:11]   "Properties11": "tNO",
+[2026-04-17 15:10:11]   "Properties12": "tNO",
+[2026-04-17 15:10:11]   "Properties13": "tNO",
+[2026-04-17 15:10:11]   "Properties14": "tNO",
+[2026-04-17 15:10:11]   "Properties15": "tNO",
+[2026-04-17 15:10:11]   "Properties16": "tNO",
+[2026-04-17 15:10:11]   "Properties17": "tNO",
+[2026-04-17 15:10:11]   "Properties18": "tNO",
+[2026-04-17 15:10:11]   "Properties19": "tNO",
+[2026-04-17 15:10:11]   "Properties20": "tNO",
+[2026-04-17 15:10:11]   "Properties21": "tNO",
+[2026-04-17 15:10:11]   "Properties22": "tNO",
+[2026-04-17 15:10:11]   "Properties23": "tNO",
+[2026-04-17 15:10:11]   "Properties24": "tNO",
+[2026-04-17 15:10:11]   "Properties25": "tNO",
+[2026-04-17 15:10:11]   "Properties26": "tNO",
+[2026-04-17 15:10:11]   "Properties27": "tNO",
+[2026-04-17 15:10:11]   "Properties28": "tNO",
+[2026-04-17 15:10:11]   "Properties29": "tNO",
+[2026-04-17 15:10:11]   "Properties30": "tNO",
+[2026-04-17 15:10:11]   "Properties31": "tNO",
+[2026-04-17 15:10:11]   "Properties32": "tNO",
+[2026-04-17 15:10:11]   "Properties33": "tNO",
+[2026-04-17 15:10:11]   "Properties34": "tNO",
+[2026-04-17 15:10:11]   "Properties35": "tNO",
+[2026-04-17 15:10:11]   "Properties36": "tNO",
+[2026-04-17 15:10:11]   "Properties37": "tNO",
+[2026-04-17 15:10:11]   "Properties38": "tNO",
+[2026-04-17 15:10:11]   "Properties39": "tNO",
+[2026-04-17 15:10:11]   "Properties40": "tNO",
+[2026-04-17 15:10:11]   "Properties41": "tNO",
+[2026-04-17 15:10:11]   "Properties42": "tNO",
+[2026-04-17 15:10:11]   "Properties43": "tNO",
+[2026-04-17 15:10:11]   "Properties44": "tNO",
+[2026-04-17 15:10:11]   "Properties45": "tNO",
+[2026-04-17 15:10:11]   "Properties46": "tNO",
+[2026-04-17 15:10:11]   "Properties47": "tNO",
+[2026-04-17 15:10:11]   "Properties48": "tNO",
+[2026-04-17 15:10:11]   "Properties49": "tNO",
+[2026-04-17 15:10:11]   "Properties50": "tNO",
+[2026-04-17 15:10:11]   "Properties51": "tNO",
+[2026-04-17 15:10:11]   "Properties52": "tNO",
+[2026-04-17 15:10:11]   "Properties53": "tNO",
+[2026-04-17 15:10:11]   "Properties54": "tNO",
+[2026-04-17 15:10:11]   "Properties55": "tNO",
+[2026-04-17 15:10:11]   "Properties56": "tNO",
+[2026-04-17 15:10:11]   "Properties57": "tNO",
+[2026-04-17 15:10:11]   "Properties58": "tNO",
+[2026-04-17 15:10:11]   "Properties59": "tNO",
+[2026-04-17 15:10:11]   "Properties60": "tNO",
+[2026-04-17 15:10:11]   "Properties61": "tNO",
+[2026-04-17 15:10:11]   "Properties62": "tNO",
+[2026-04-17 15:10:11]   "Properties63": "tNO",
+[2026-04-17 15:10:11]   "Properties64": "tNO",
+[2026-04-17 15:10:11]   "CompanyRegistrationNumber": null,
+[2026-04-17 15:10:11]   "VerificationNumber": null,
+[2026-04-17 15:10:11]   "DiscountBaseObject": "dgboNone",
+[2026-04-17 15:10:11]   "DiscountRelations": "dgrLowestDiscount",
+[2026-04-17 15:10:11]   "TypeReport": "atCompany",
+[2026-04-17 15:10:11]   "ThresholdOverlook": "tNO",
+[2026-04-17 15:10:11]   "SurchargeOverlook": "tNO",
+[2026-04-17 15:10:11]   "DownPaymentInterimAccount": null,
+[2026-04-17 15:10:11]   "OperationCode347": "ocSalesOrServicesRevenues",
+[2026-04-17 15:10:11]   "InsuranceOperation347": "tNO",
+[2026-04-17 15:10:11]   "HierarchicalDeduction": "tNO",
+[2026-04-17 15:10:11]   "ShaamGroup": "sgServicesAndAsset",
+[2026-04-17 15:10:11]   "WithholdingTaxCertified": "tNO",
+[2026-04-17 15:10:11]   "BookkeepingCertified": "tNO",
+[2026-04-17 15:10:11]   "PlanningGroup": null,
+[2026-04-17 15:10:11]   "Affiliate": "tNO",
+[2026-04-17 15:10:11]   "Industry": null,
+[2026-04-17 15:10:11]   "VatIDNum": null,
+[2026-04-17 15:10:11]   "DatevAccount": null,
+[2026-04-17 15:10:11]   "DatevFirstDataEntry": "tYES",
+[2026-04-17 15:10:11]   "UseShippedGoodsAccount": "tYES",
+[2026-04-17 15:10:11]   "GTSRegNo": null,
+[2026-04-17 15:10:11]   "GTSBankAccountNo": null,
+[2026-04-17 15:10:11]   "GTSBillingAddrTel": null,
+[2026-04-17 15:10:11]   "ETaxWebSite": null,
+[2026-04-17 15:10:11]   "HouseBankIBAN": "",
+[2026-04-17 15:10:11]   "VATRegistrationNumber": null,
+[2026-04-17 15:10:11]   "RepresentativeName": null,
+[2026-04-17 15:10:11]   "IndustryType": null,
+[2026-04-17 15:10:11]   "BusinessType": null,
+[2026-04-17 15:10:11]   "Series": 1,
+[2026-04-17 15:10:11]   "AutomaticPosting": "apNo",
+[2026-04-17 15:10:11]   "InterestAccount": null,
+[2026-04-17 15:10:11]   "FeeAccount": null,
+[2026-04-17 15:10:11]   "CampaignNumber": null,
+[2026-04-17 15:10:11]   "AliasName": null,
+[2026-04-17 15:10:11]   "DefaultBlanketAgreementNumber": null,
+[2026-04-17 15:10:11]   "EffectiveDiscount": "dgrLowestDiscount",
+[2026-04-17 15:10:11]   "NoDiscounts": "tNO",
+[2026-04-17 15:10:11]   "EffectivePrice": "epDefaultPriority",
+[2026-04-17 15:10:11]   "EffectivePriceConsidersPriceBeforeDiscount": "tNO",
+[2026-04-17 15:10:11]   "GlobalLocationNumber": null,
+[2026-04-17 15:10:11]   "EDISenderID": null,
+[2026-04-17 15:10:11]   "EDIRecipientID": null,
+[2026-04-17 15:10:11]   "ResidenNumber": "rntSpanishFiscalID",
+[2026-04-17 15:10:11]   "RelationshipCode": null,
+[2026-04-17 15:10:11]   "RelationshipDateFrom": null,
+[2026-04-17 15:10:11]   "RelationshipDateTill": null,
+[2026-04-17 15:10:11]   "UnifiedFederalTaxID": null,
+[2026-04-17 15:10:11]   "AttachmentEntry": null,
+[2026-04-17 15:10:11]   "TypeOfOperation": null,
+[2026-04-17 15:10:11]   "EndorsableChecksFromBP": "tYES",
+[2026-04-17 15:10:11]   "AcceptsEndorsedChecks": "tNO",
+[2026-04-17 15:10:11]   "OwnerCode": null,
+[2026-04-17 15:10:11]   "BlockSendingMarketingContent": "tNO",
+[2026-04-17 15:10:11]   "AgentCode": null,
+[2026-04-17 15:10:11]   "PriceMode": null,
+[2026-04-17 15:10:11]   "EDocGenerationType": null,
+[2026-04-17 15:10:11]   "EDocStreet": null,
+[2026-04-17 15:10:11]   "EDocStreetNumber": null,
+[2026-04-17 15:10:11]   "EDocBuildingNumber": null,
+[2026-04-17 15:10:11]   "EDocZipCode": null,
+[2026-04-17 15:10:11]   "EDocCity": null,
+[2026-04-17 15:10:11]   "EDocCountry": null,
+[2026-04-17 15:10:11]   "EDocDistrict": null,
+[2026-04-17 15:10:11]   "EDocRepresentativeFirstName": null,
+[2026-04-17 15:10:11]   "EDocRepresentativeSurname": null,
+[2026-04-17 15:10:11]   "EDocRepresentativeCompany": null,
+[2026-04-17 15:10:11]   "EDocRepresentativeFiscalCode": null,
+[2026-04-17 15:10:11]   "EDocRepresentativeAdditionalId": null,
+[2026-04-17 15:10:11]   "EDocPECAddress": null,
+[2026-04-17 15:10:11]   "IPACodeForPA": null,
+[2026-04-17 15:10:11]   "UpdateDate": "2026-04-17T00:00:00Z",
+[2026-04-17 15:10:11]   "UpdateTime": "15:10:10",
+[2026-04-17 15:10:11]   "ExemptionMaxAmountValidationType": "emaIndividual",
+[2026-04-17 15:10:11]   "ECommerceMerchantID": null,
+[2026-04-17 15:10:11]   "UseBillToAddrToDetermineTax": "tNO",
+[2026-04-17 15:10:11]   "CreateDate": "2026-04-17T00:00:00Z",
+[2026-04-17 15:10:11]   "CreateTime": "15:10:10",
+[2026-04-17 15:10:11]   "DefaultTransporterEntry": null,
+[2026-04-17 15:10:11]   "DefaultTransporterLineNumber": null,
+[2026-04-17 15:10:11]   "FCERelevant": "tNO",
+[2026-04-17 15:10:11]   "FCEValidateBaseDelivery": "tNO",
+[2026-04-17 15:10:11]   "MainUsage": null,
+[2026-04-17 15:10:11]   "EBooksVATExemptionCause": null,
+[2026-04-17 15:10:11]   "LegalText": null,
+[2026-04-17 15:10:11]   "DataVersion": 1,
+[2026-04-17 15:10:11]   "ExchangeRateForIncomingPayment": "tYES",
+[2026-04-17 15:10:11]   "ExchangeRateForOutgoingPayment": "tYES",
+[2026-04-17 15:10:11]   "CertificateDetails": null,
+[2026-04-17 15:10:11]   "DefaultCurrency": null,
+[2026-04-17 15:10:11]   "EORINumber": null,
+[2026-04-17 15:10:11]   "FCEAsPaymentMeans": "tNO",
+[2026-04-17 15:10:11]   "U_Location": null,
+[2026-04-17 15:10:11]   "U_Dept": null,
+[2026-04-17 15:10:11]   "U_DisCount": 0.0,
+[2026-04-17 15:10:11]   "U_Belong": null,
+[2026-04-17 15:10:11]   "U_Division": "LAG",
+[2026-04-17 15:10:11]   "U_Type": null,
+[2026-04-17 15:10:11]   "U_ShortName": null,
+[2026-04-17 15:10:11]   "U_Prepaid": null,
+[2026-04-17 15:10:11]   "U_LastPay": null,
+[2026-04-17 15:10:11]   "U_ZQ": null,
+[2026-04-17 15:10:11]   "U_LSBM": null,
+[2026-04-17 15:10:11]   "U_ZDDZ": "Y",
+[2026-04-17 15:10:11]   "U_IsSync": "S",
+[2026-04-17 15:10:11]   "ElectronicProtocols": [],
+[2026-04-17 15:10:11]   "BPAddresses": [],
+[2026-04-17 15:10:11]   "ContactEmployees": [],
+[2026-04-17 15:10:11]   "BPAccountReceivablePaybleCollection": [
+[2026-04-17 15:10:11]     {
+[2026-04-17 15:10:11]       "AccountType": "bpat_DownPayment",
+[2026-04-17 15:10:11]       "AccountCode": "160001",
+[2026-04-17 15:10:11]       "BPCode": "LAG0601"
+[2026-04-17 15:10:11]     }
+[2026-04-17 15:10:11]   ],
+[2026-04-17 15:10:11]   "BPPaymentMethods": [],
+[2026-04-17 15:10:11]   "BPWithholdingTaxCollection": [],
+[2026-04-17 15:10:11]   "BPPaymentDates": [],
+[2026-04-17 15:10:11]   "BPBranchAssignment": [],
+[2026-04-17 15:10:11]   "BPBankAccounts": [],
+[2026-04-17 15:10:11]   "BPFiscalTaxIDCollection": [],
+[2026-04-17 15:10:11]   "DiscountGroups": [],
+[2026-04-17 15:10:11]   "BPIntrastatExtension": {},
+[2026-04-17 15:10:11]   "BPBlockSendingMarketingContents": [],
+[2026-04-17 15:10:11]   "BPCurrenciesCollection": []
+[2026-04-17 15:10:11] }
+[2026-04-17 15:12:06] [CUSTOMER] Pre-check payload
+[2026-04-17 15:12:06] {
+[2026-04-17 15:12:06]   "CardCode": "LAG0602",
+[2026-04-17 15:12:06]   "CardName": "LAG-Gentec Energy Nigeria Ltd",
+[2026-04-17 15:12:06]   "CardType": "cCustomer",
+[2026-04-17 15:12:06]   "GroupCode": 105,
+[2026-04-17 15:12:06]   "Currency": "NGN",
+[2026-04-17 15:12:06]   "Phone1": "+234 8087854816",
+[2026-04-17 15:12:06]   "SalesPersonCode": 22,
+[2026-04-17 15:12:06]   "PayTermsGrpCode": -1,
+[2026-04-17 15:12:06]   "PriceListNum": 1,
+[2026-04-17 15:12:06]   "Country": "CN",
+[2026-04-17 15:12:06]   "Valid": "tYES",
+[2026-04-17 15:12:06]   "Frozen": "tNO",
+[2026-04-17 15:12:06]   "U_Division": "LAG",
+[2026-04-17 15:12:06]   "U_ZDDZ": "Y",
+[2026-04-17 15:12:06]   "U_IsSync": "S"
+[2026-04-17 15:12:06] }
+[2026-04-17 19:01:45] [SAP_LIST] Listed open SAP flows kind=all total=24
+[2026-04-17 19:02:18] [BLACKLIST] IP 66.132.195.108 visited unknown path  with method PRI; blocked for 24 hour(s)
+[2026-04-17 19:22:56] [BPM_BRIDGE] Built summary business_key=ab13e8d4-1947-49a4-acce-d47859fd9267 doc_entry=- pay_doc_entry=-
+[2026-04-17 19:23:30] [BPM_BRIDGE] Built summary business_key=2a682cb3-f67b-4cb0-a246-7bdd97814489 doc_entry=- pay_doc_entry=-

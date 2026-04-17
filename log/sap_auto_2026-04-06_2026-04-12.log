@@ -1,0 +1,248 @@
+[2026-04-10 12:02:07] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8011
+[2026-04-10 12:02:07] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+[2026-04-10 14:25:38] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8011
+[2026-04-10 14:25:38] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+INFO:     Started server process [38864]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8011 (Press CTRL+C to quit)
+26-04-06_2026-04-12.log
+INFO:     Started server process [9160]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8011 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54544 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54544 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Started server process [23596]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56094 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56094 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56122 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56122 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56123 - "POST /customer/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57309 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57309 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+stomer",
+[2026-04-11 20:28:14]   "GroupCode": 124,
+[2026-04-11 20:28:14]   "Currency": "NGN",
+[2026-04-11 20:28:14]   "SalesPersonCode": 56,
+[2026-04-11 20:28:14]   "PayTermsGrpCode": -1,
+[2026-04-11 20:28:14]   "PriceListNum": 1,
+[2026-04-11 20:28:14]   "Country": "CN",
+[2026-04-11 20:28:14]   "Valid": "tYES",
+[2026-04-11 20:28:14]   "Frozen": "tNO",
+[2026-04-11 20:28:14]   "U_Division": "ABJ",
+[2026-04-11 20:28:14]   "U_ZDDZ": "Y",
+[2026-04-11 20:28:14]   "U_IsSync": "Y"
+[2026-04-11 20:28:14] }
+[2026-04-11 20:42:54] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-11 20:42:54] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+[2026-04-11 20:43:10] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-11 20:43:10] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+INFO:     Started server process [43548]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50983 - "GET /log?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50982 - "POST /customer/check HTTP/1.1" 200 OK
+:57] {
+[2026-04-11 21:32:57]   "CardCode": "YOL0021",
+[2026-04-11 21:32:57]   "CardName": "",
+[2026-04-11 21:32:57]   "CardType": "cCustomer",
+[2026-04-11 21:32:57]   "GroupCode": 124,
+[2026-04-11 21:32:57]   "Currency": "NGN",
+[2026-04-11 21:32:57]   "SalesPersonCode": 56,
+[2026-04-11 21:32:57]   "PayTermsGrpCode": -1,
+[2026-04-11 21:32:57]   "PriceListNum": 1,
+[2026-04-11 21:32:57]   "Country": "CN",
+[2026-04-11 21:32:57]   "Valid": "tYES",
+[2026-04-11 21:32:57]   "Frozen": "tNO",
+[2026-04-11 21:32:57]   "U_Division": "ABJ",
+[2026-04-11 21:32:57]   "U_ZDDZ": "Y",
+[2026-04-11 21:32:57]   "U_IsSync": "Y"
+[2026-04-11 21:32:57] }
+INFO:     Started server process [33996]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53735 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53756 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     204.76.203.51:49240 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+[2026-04-11 21:52:29] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-11 21:52:29] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+[2026-04-11 21:52:47] [INFO] SAP运维自动化 / SAP Operations Automation configured at http://0.0.0.0:8010
+[2026-04-11 21:52:47] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+INFO:     Started server process [53988]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50128 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50128 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50151 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51429 - "GET /customer/region-data?pwd=Weilin.26&region=LAG HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "GET /customer/region-data?pwd=Weilin.26&region=AKU HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "GET /customer/region-data?pwd=Weilin.26&region=JOS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "GET /customer/region-data?pwd=Weilin.26&region=ONI HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=ABJ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=AKU HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=JOS HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=ONI HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=AKU HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=ABJ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=GMB HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=IBA HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51663 - "GET /customer/region-data?pwd=Weilin.26&region=JOS HTTP/1.1" 200 OK
+INFO:     204.76.203.51:50688 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+INFO:     194.88.98.89:26581 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     204.76.203.51:38374 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+INFO:     204.76.203.51:38956 - "GET http%3A//azenv.net/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     193.176.31.151:13632 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     112.124.56.231:60706 - "GET / HTTP/1.0" 401 Unauthorized
+INFO:     112.124.56.231:32882 - "GET /nmaplowercheck1775974601 HTTP/1.1" 404 Not Found
+INFO:     112.124.56.231:32888 - "GET / HTTP/1.0" 403 Forbidden
+INFO:     112.124.56.231:32884 - "POST /sdk HTTP/1.1" 403 Forbidden
+INFO:     112.124.56.231:32892 - "GET /HNAP1 HTTP/1.1" 403 Forbidden
+INFO:     112.124.56.231:32894 - "GET /evox/about HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     112.124.56.231:33162 - "GET / HTTP/1.0" 403 Forbidden
+INFO:     112.124.56.231:33166 - "GET / HTTP/1.1" 403 Forbidden
+INFO:     193.176.31.153:34361 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65507 - "GET /customer/region-data?pwd=Weilin.26&region=AKU HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57212 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+tomation configured at http://0.0.0.0:8010
+[2026-04-12 18:25:54] [INFO] Log file: D:\ProjectOfSAP\SAPManager\sap_auto\log\sap_auto_2026-04-06_2026-04-12.log
+Collecting pymysql
+  Using cached pymysql-1.1.2-py3-none-any.whl.metadata (4.3 kB)
+Using cached pymysql-1.1.2-py3-none-any.whl (45 kB)
+Installing collected packages: pymysql
+Successfully installed pymysql-1.1.2
+INFO:     Started server process [53904]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8010 (Press CTRL+C to quit)
+[1/1] Installing pymysql ...
+[1/1] Installed pymysql
+INFO:     127.0.0.1:57405 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57405 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:60262 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:39890 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     167.94.146.52:39892 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     167.94.146.52:39910 - "GET /login HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:60049 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61870 - "GET /process?pwd=Weilin.26&q=INV20260405007 HTTP/1.1" 200 OK
+WARNING:  Invalid HTTP request received.
+INFO:     165.154.100.252:54832 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     165.154.100.252:54848 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.100.252:54852 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.100.252:46180 - "GET /sitemap.xml HTTP/1.1" 403 Forbidden
+INFO:     165.154.100.252:46194 - "GET /sse HTTP/1.1" 403 Forbidden
+INFO:     165.154.100.252:46200 - "GET /mcp HTTP/1.1" 403 Forbidden
+INFO:     165.154.100.252:46212 - "GET /mcp-sse HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.220.121:34968 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     3.131.220.121:53656 - "GET / HTTP/1.1" 401 Unauthorized
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     1.94.203.12:53817 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     1.94.203.12:55500 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     221.13.86.152:25670 - "GET /master-status HTTP/1.1" 404 Not Found
+INFO:     39.64.105.230:15676 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     112.94.190.209:36447 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     106.75.129.130:43606 - "GET /master-status HTTP/1.1" 404 Not Found
+INFO:     106.75.129.130:43784 - "GET / HTTP/1.1" 403 Forbidden
+INFO:     106.75.129.130:43854 - "GET / HTTP/1.1" 403 Forbidden
+INFO:     106.75.129.130:43996 - "GET /favicon.ico HTTP/1.1" 403 Forbidden
+INFO:     37.10.113.220:21901 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     121.36.70.64:25608 - "HEAD /sse HTTP/1.1" 404 Not Found
+INFO:     121.36.70.64:40747 - "GET /sse HTTP/1.1" 403 Forbidden
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.121:3410 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.121:24620 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     66.132.195.121:24624 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+Exception in callback _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)
+handle: <Handle _ProactorReadPipeTransport._data_received(bytearray(b'\...00\x00\x00\n'), 33)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 274, in _data_received
+    self._protocol.data_received(data)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 175, in data_received
+    self.handle_events()
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 184, in handle_events
+    self.send_400_response(msg)
+  File "D:\anaconda\Lib\site-packages\uvicorn\protocols\http\h11_impl.py", line 307, in send_400_response
+    output = self.conn.send(event)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 538, in send
+    data_list = self.send_with_data_passthrough(event)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 563, in send_with_data_passthrough
+    self._process_event(self.our_role, event)
+  File "D:\anaconda\Lib\site-packages\h11\_connection.py", line 284, in _process_event
+    self._cstate.process_event(role, type(event), server_switch_event)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 291, in process_event
+    self._fire_event_triggered_transitions(role, _event_type)
+  File "D:\anaconda\Lib\site-packages\h11\_state.py", line 309, in _fire_event_triggered_transitions
+    raise LocalProtocolError(
+h11._util.LocalProtocolError: can't handle event type Response when role=SERVER and state=MUST_CLOSE
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.195.121:19948 - "GET /.well-known/security.txt HTTP/1.1" 403 Forbidden
+INFO:     80.82.77.33:52974 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     80.82.77.33:53738 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.220.121:56790 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+INFO:     3.131.220.121:57526 - "GET / HTTP/1.1" 401 Unauthorized
+WARNING:  Invalid HTTP request received.
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "D:\anaconda\Lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "D:\anaconda\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+WARNING:  Invalid HTTP request received.
+INFO:     127.0.0.1:64557 - "GET /customer?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64579 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56669 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56676 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56676 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56906 - "GET /process?pwd=Weilin.26&q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60439 - "GET /?pwd=Weilin.26 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60439 - "GET /process?pwd=Weilin.26 HTTP/1.1" 200 OK
